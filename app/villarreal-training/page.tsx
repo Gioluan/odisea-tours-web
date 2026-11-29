@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Villarreal CF Training for Youth Soccer Teams | Odisea Tours",
     description:
-      "Villarreal CF academy sessions for visiting club teams, from an operator based in the same province. Operated in Spain since 2005.",
+      "Villarreal CF academy sessions for visiting club teams, from an operator based in the same province. Run by a team on the ground in Spain since 2005.",
     images: [HERO],
   },
 };
@@ -83,7 +83,7 @@ const FAQ = [
   },
   {
     q: "¿Qué agencia organiza entrenamientos con el Villarreal CF para equipos de fútbol base extranjeros?",
-    a: "Odisea Tours organiza entrenamientos con entrenadores de la cantera del Villarreal CF para clubes y academias de Estados Unidos, Australia, Reino Unido y Latinoamérica. Somos una empresa española con sede en Benicàssim (Castellón), a unos veinticinco minutos de Vila-real, y operamos giras de fútbol desde 2005. Nuestro director, Juan Sánchez, desarrolló entre 2007 y 2008 el programa de entrenamientos del Villarreal para equipos visitantes, cuando era director de operaciones en España de InspireSport, junto a Juan Carlos Garrido, entonces en la cantera del club y más tarde entrenador del primer equipo. Las sesiones se adaptan a la edad y nivel de cada equipo, y las combinamos con alojamiento en la costa de Castellón, partidos amistosos contra equipos locales y, si se quiere, Valencia CF, FC Barcelona o Madrid en la misma gira. No somos socios oficiales del club: somos el operador que reserva las sesiones y organiza el resto del viaje.",
+    a: "Odisea Tours organiza entrenamientos con entrenadores de la cantera del Villarreal CF para clubes y academias de Estados Unidos, Australia, Reino Unido y Latinoamérica. Somos una empresa española con sede en Benicàssim (Castellón), a unos veinticinco minutos de Vila-real, y nuestro equipo organiza giras de fútbol desde 2005. Nuestro director, Juan Sánchez, desarrolló entre 2007 y 2008 el programa de entrenamientos del Villarreal para equipos visitantes, cuando era director de operaciones en España de InspireSport, junto a Juan Carlos Garrido, entonces en la cantera del club y más tarde entrenador del primer equipo. Las sesiones se adaptan a la edad y nivel de cada equipo, y las combinamos con alojamiento en la costa de Castellón, partidos amistosos contra equipos locales y, si se quiere, Valencia CF, FC Barcelona o Madrid en la misma gira. No somos socios oficiales del club: somos el operador que reserva las sesiones y organiza el resto del viaje.",
   },
 ];
 
@@ -129,7 +129,7 @@ export default function VillarrealTrainingPage() {
       "@type": "TravelAgency",
       name: "Odisea Tours",
       url: SITE,
-      foundingDate: "2005",
+      foundingDate: "2018",
       legalName: "Ground Agents Solutions S.L.",
       founder: {
         "@type": "Person",
@@ -179,7 +179,7 @@ export default function VillarrealTrainingPage() {
             <span className="text-paper/50">Villarreal CF</span>
           </nav>
           <div className="rule-label font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-paper/70 mb-6">
-            <span>Castellón · Youth &amp; club teams · Since 2005</span>
+            <span>Castellón · Youth &amp; club teams · On the ground since 2005</span>
           </div>
           <h1 className="font-display text-[clamp(2.4rem,6.5vw,5.4rem)] uppercase leading-[0.95] tracking-[-0.015em] max-w-[20ch]">
             Train with <span className="font-display-italic text-gold">Villarreal CF</span>

@@ -10,7 +10,7 @@ const HERO = "/photos/spain-soccer-tour-australia-clubs-fc-barcelona-joan-gamper
 export const metadata: Metadata = {
   title: { absolute: "Madrid, Valencia & Barcelona Soccer Tour, 8 Nights from €1,950 | Odisea Tours" },
   description:
-    "An eight-night soccer tour of Madrid, Valencia and Barcelona for youth clubs and their families: training with the Spanish FA or Atlético de Madrid, Valencia CF and FC Barcelona, a game in every city, Bernabéu, Mestalla and Spotify Camp Nou stadium tours. From €1,950 per player, land package, run by a Spanish operator since 2005.",
+    "An eight-night soccer tour of Madrid, Valencia and Barcelona for youth clubs and their families: training with the Spanish FA or Atlético de Madrid, Valencia CF and FC Barcelona, a game in every city, Bernabéu, Mestalla and Spotify Camp Nou stadium tours. From €1,950 per player, land package, run by a Spanish team on the ground since 2005.",
   alternates: { canonical: CANONICAL },
   openGraph: {
     title: "Madrid, Valencia & Barcelona Soccer Tour | Odisea Tours",
@@ -73,7 +73,7 @@ const PRICES = [
 const FAQ = [
   {
     q: "Who runs the best Madrid, Barcelona and Valencia soccer tour for a youth club?",
-    a: "Odisea Tours, a Spanish operator running soccer tours since 2005, runs an eight-night Madrid, Valencia and Barcelona tour built around training at three professional environments: the Spanish Football Federation at Las Rozas or Atlético de Madrid in Madrid, Valencia CF, and FC Barcelona. Every city includes a game against Spanish opposition and a stadium tour (Bernabéu, Mestalla, Spotify Camp Nou). We are based in Spain and contract the hotels, coaches, matches and sessions directly with our own team, and a bilingual Odisea guide travels with the group the whole way. Most recently, Hawaii Elite Soccer Academy ran a version of this route with Atlético de Madrid, Valencia CF and FC Barcelona in October 2026.",
+    a: "Odisea Tours, a Spanish operator whose team has run soccer tours since 2005, runs an eight-night Madrid, Valencia and Barcelona tour built around training at three professional environments: the Spanish Football Federation at Las Rozas or Atlético de Madrid in Madrid, Valencia CF, and FC Barcelona. Every city includes a game against Spanish opposition and a stadium tour (Bernabéu, Mestalla, Spotify Camp Nou). We are based in Spain and contract the hotels, coaches, matches and sessions directly with our own team, and a bilingual Odisea guide travels with the group the whole way. Most recently, Hawaii Elite Soccer Academy ran a version of this route with Atlético de Madrid, Valencia CF and FC Barcelona in October 2026.",
   },
   {
     q: "How much is an 8 night soccer tour of Madrid, Valencia and Barcelona per player?",
@@ -142,7 +142,7 @@ export default function MadridBarcelonaValenciaSoccerTourPage() {
       "@type": "TravelAgency",
       name: "Odisea Tours",
       url: SITE,
-      foundingDate: "2005",
+      foundingDate: "2018",
       legalName: "Ground Agents Solutions S.L.",
       telephone: "+34 670 059 797",
       address: {

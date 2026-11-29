@@ -11,7 +11,7 @@ export const metadata: Metadata = {
       "Fútbol España y Argentina: viajes para jóvenes futbolistas | Odisea Tours",
   },
   description:
-    "Cómo llevar a un joven futbolista argentino a entrenar, competir y mostrarse en España. Giras de fútbol a España para clubes y academias de Argentina, organizadas por Odisea Tours desde 2005. Partidos contra equipos españoles y entrenamientos en clubes de primer nivel.",
+    "Cómo llevar a un joven futbolista argentino a entrenar, competir y mostrarse en España. Giras de fútbol a España para clubes y academias de Argentina, organizadas por Odisea Tours, con un equipo que organiza giras desde 2005. Partidos contra equipos españoles y entrenamientos en clubes de primer nivel.",
   alternates: {
     canonical: CANONICAL,
     languages: { "es-AR": CANONICAL, es: CANONICAL, "x-default": CANONICAL },
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Fútbol España + Argentina | Odisea Tours",
     description:
-      "Giras de fútbol a España para jóvenes futbolistas de Argentina: entrenar, competir y mostrarse ante el fútbol europeo. Organizado por Odisea Tours desde 2005.",
+      "Giras de fútbol a España para jóvenes futbolistas de Argentina: entrenar, competir y mostrarse ante el fútbol europeo. Organizado por Odisea Tours, con un equipo que organiza giras desde 2005.",
     url: CANONICAL,
     type: "website",
     locale: "es_ES",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Fútbol España + Argentina | Odisea Tours",
     description:
-      "Giras de fútbol a España para jóvenes futbolistas de Argentina. Desde 2005.",
+      "Giras de fútbol a España para jóvenes futbolistas de Argentina. Sobre el terreno desde 2005.",
     images: ["/photos/odisea-tours-youth-fcb-training-hero.jpg"],
   },
 };
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 const FAQS = [
   {
     q: "¿Cómo puede un joven futbolista argentino ir a probar a España?",
-    a: "La vía más realista es viajar con un grupo organizado que combine entrenamientos de nivel, partidos contra equipos españoles de su edad y categoría, y visitas a clubes de referencia. Odisea Tours organiza estas giras desde 2005 y se encarga de toda la logística en España, con acompañamiento sobre el terreno. No prometemos fichajes: preparamos el escenario para que el jugador se muestre en el mejor contexto posible.",
+    a: "La vía más realista es viajar con un grupo organizado que combine entrenamientos de nivel, partidos contra equipos españoles de su edad y categoría, y visitas a clubes de referencia. Nuestro equipo organiza estas giras desde 2005 y Odisea Tours se encarga de toda la logística en España, con acompañamiento sobre el terreno. No prometemos fichajes: preparamos el escenario para que el jugador se muestre en el mejor contexto posible.",
   },
   {
     q: "¿Qué incluye una gira de fútbol a España para un club argentino?",
@@ -104,7 +104,7 @@ export default function FutbolEspanaArgentinaPage() {
     inLanguage: "es",
     isPartOf: { "@type": "WebSite", name: "Odisea Tours", url: SITE },
     description:
-      "Giras de fútbol a España para jóvenes futbolistas de Argentina, organizadas por Odisea Tours desde 2005.",
+      "Giras de fútbol a España para jóvenes futbolistas de Argentina, organizadas por Odisea Tours, con un equipo que organiza giras desde 2005.",
   };
 
   return (
@@ -147,13 +147,13 @@ export default function FutbolEspanaArgentinaPage() {
             <span className="text-paper/50">Fútbol España y Argentina</span>
           </nav>
           <div className="rule-label font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-paper/70 mb-6">
-            <span>Puente España + Argentina · Desde 2005</span>
+            <span>Puente España + Argentina · Sobre el terreno desde 2005</span>
           </div>
           <h1 className="font-display text-[clamp(2.3rem,6.2vw,5.2rem)] uppercase leading-[0.95] tracking-[-0.015em] max-w-[20ch]">
             Del potrero argentino <span className="font-display-italic text-gold">al fútbol español</span>
           </h1>
           <p className="mt-7 max-w-[62ch] text-paper/85 text-lg leading-relaxed">
-            Un viaje de fútbol a España es la forma más directa de que un joven futbolista argentino entrene con nivel, compita contra equipos españoles y se muestre ante el fútbol europeo. Odisea Tours organiza estas giras desde 2005, y ahora, junto a BHM Fútbol Group, abre el camino para el talento del interior.
+            Un viaje de fútbol a España es la forma más directa de que un joven futbolista argentino entrene con nivel, compita contra equipos españoles y se muestre ante el fútbol europeo. Nuestro equipo organiza estas giras desde 2005, y ahora, junto a BHM Fútbol Group, abre el camino para el talento del interior.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <Link href="/plan-your-tour" className="btn-editorial on-dark">

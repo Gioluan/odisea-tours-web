@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "Soccer tours in Spain run by a Spanish team on the ground since 2005. Training at FC Barcelona, Valencia CF and the Spanish Football Federation. Matches against Spanish academy or amateur sides. Stadium days at Camp Nou, Bernabéu and Mestalla. From $1,400 per player.",
   alternates: { canonical: CANONICAL },
   openGraph: {
-    title: "Soccer Tours in Spain | Odisea Tours · Since 2005",
+    title: "Soccer Tours in Spain | Odisea Tours",
     description:
       "Youth, pre-season, tournament and veterans soccer tours in Spain. Training at FC Barcelona, Valencia CF and the Spanish FA. Stadium days at Camp Nou, Bernabéu and Mestalla.",
     url: CANONICAL,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Soccer Tours in Spain | Odisea Tours",
     description:
-      "Youth, pre-season, tournament and veterans soccer tours in Spain. Since 2005.",
+      "Youth, pre-season, tournament and veterans soccer tours in Spain. On the ground since 2005.",
     images: ["/photos/odisea-tours-youth-fcb-training-hero.jpg"],
   },
 };
@@ -147,7 +147,7 @@ export default function SoccerToursSpainPillarPage() {
             <span className="text-paper/50">Soccer Tours in Spain</span>
           </nav>
           <div className="rule-label font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-paper/70 mb-6">
-            <span>Pillar guide · Since 2005</span>
+            <span>Pillar guide · On the ground since 2005</span>
           </div>
           <h1 className="font-display text-[clamp(2.4rem,6.5vw,5.4rem)] uppercase leading-[0.95] tracking-[-0.015em] max-w-[20ch]">
             Soccer Tours <span className="font-display-italic text-gold">in Spain</span>
@@ -544,7 +544,7 @@ export default function SoccerToursSpainPillarPage() {
           <div className="mt-12 grid md:grid-cols-3 gap-6">
             <div className="border border-ink/15 p-7">
               <div className="font-display text-4xl text-gold-deep">2005</div>
-              <div className="mt-3 font-mono-editorial text-[0.6rem] tracking-[0.26em] uppercase text-ink/55">Founded</div>
+              <div className="mt-3 font-mono-editorial text-[0.6rem] tracking-[0.26em] uppercase text-ink/55">First tour</div>
               <p className="mt-4 text-ink-soft leading-relaxed text-[0.97rem]">
                 Twenty years building soccer tours in Spain. Long enough that the academy directors and federation contacts we work with came up through the system together.
               </p>

@@ -71,7 +71,7 @@ export default function PasswordGate({ slug, clubName }: { slug: string; clubNam
         </form>
 
         <p className="mt-16 text-paper/40 font-mono-editorial text-[0.62rem] tracking-[0.28em] uppercase">
-          odisea-tours.com · since 2005
+          odisea-tours.com · organizing tours since 2005
         </p>
       </div>
     </main>

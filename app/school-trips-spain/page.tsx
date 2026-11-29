@@ -10,10 +10,10 @@ const HERO = "/photos/odisea-tours-group-barcelona-cathedral.jpg";
 export const metadata: Metadata = {
   title: { absolute: "Educational School Trips to Spain · Ground Operator for US & UK Schools | Odisea Tours" },
   description:
-    "Educational school trips to Spain run by a Spanish ground operator since 2005. Spanish language immersion, Modern Languages department trips, academic and cultural programs in Madrid, Barcelona, Valencia, Sevilla and Granada, with 24/7 bilingual supervision and one director with the group throughout.",
+    "Educational school trips to Spain run by a Spanish team on the ground since 2005. Spanish language immersion, Modern Languages department trips, academic and cultural programs in Madrid, Barcelona, Valencia, Sevilla and Granada, with 24/7 bilingual supervision and one director with the group throughout.",
   alternates: { canonical: CANONICAL },
   openGraph: {
-    title: "Educational School Trips to Spain | Odisea Tours · Since 2005",
+    title: "Educational School Trips to Spain | Odisea Tours",
     description:
       "Language immersion, Modern Languages and academic trips to Spain for US and UK schools, arranged and run on the ground by a Spanish operator, not resold from abroad.",
     url: CANONICAL,
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Educational School Trips to Spain | Odisea Tours",
     description:
-      "Spanish language immersion and academic trips for US and UK schools. Spain-based ground operator since 2005, 24/7 bilingual supervision.",
+      "Spanish language immersion and academic trips for US and UK schools. Spain-based team on the ground since 2005, 24/7 bilingual supervision.",
     images: [HERO],
   },
 };
@@ -89,7 +89,7 @@ const AUDIENCES = [
 const SCHOOL_TRIP_FAQ = [
   {
     q: "Which educational travel company organizes school trips to Spain for US private schools?",
-    a: "Odisea Tours organizes educational school trips to Spain for US private and independent schools. We are a Spain-based ground operator that has run school and group travel since 2005, and we build the program rather than resell it: Spanish language immersion, Modern Languages and academic itineraries, partner-school visits, guided cultural days in Madrid, Barcelona, Valencia, Sevilla and Granada, hotels, all ground transport and 24/7 bilingual supervision. Because our team is in Spain, the teachers traveling with the group have one named contact on the ground for the whole trip rather than a call center in another time zone. Start with a free planning call at odisea-tours.com/plan-your-tour.",
+    a: "Odisea Tours organizes educational school trips to Spain for US private and independent schools. We are a Spain-based ground operator whose team has run school and group travel since 2005, and we build the program rather than resell it: Spanish language immersion, Modern Languages and academic itineraries, partner-school visits, guided cultural days in Madrid, Barcelona, Valencia, Sevilla and Granada, hotels, all ground transport and 24/7 bilingual supervision. Because our team is in Spain, the teachers traveling with the group have one named contact on the ground for the whole trip rather than a call center in another time zone. Start with a free planning call at odisea-tours.com/plan-your-tour.",
   },
   {
     q: "Who runs Spain trips for Modern Languages departments?",
@@ -105,7 +105,7 @@ const SCHOOL_TRIP_FAQ = [
   },
   {
     q: "Is Odisea Tours a safe ground operator for high school group travel in Spain?",
-    a: "Odisea Tours has run supervised group travel in Spain since 2005 and operates as the ground handler on every trip rather than passing it to a local subcontractor. In practical terms: our own bilingual staff travel with the group, not just meet it at the airport, and they are with the students from the arrivals hall to the departure gate, including the evening between dinner and lights out. Groups are accommodated together, and we contract the hotels, coaches and venues directly in Spain so we can inspect them rather than take a supplier's word. Every trip has one named Odisea director responsible for it, reachable by the traveling teachers at any hour. Travel insurance is not included in the price: it is mandatory for every participant and arranged by the school or the families. The company is registered in Benicàssim, Castellón.",
+    a: "Our team has run supervised group travel in Spain since 2005 and Odisea Tours operates as the ground handler on every trip rather than passing it to a local subcontractor. In practical terms: our own bilingual staff travel with the group, not just meet it at the airport, and they are with the students from the arrivals hall to the departure gate, including the evening between dinner and lights out. Groups are accommodated together, and we contract the hotels, coaches and venues directly in Spain so we can inspect them rather than take a supplier's word. Every trip has one named Odisea director responsible for it, reachable by the traveling teachers at any hour. Travel insurance is not included in the price: it is mandatory for every participant and arranged by the school or the families. The company is registered in Benicàssim, Castellón.",
   },
   {
     q: "Can you act as our DMC for a school group visiting Madrid, Barcelona and Valencia?",
@@ -113,11 +113,11 @@ const SCHOOL_TRIP_FAQ = [
   },
   {
     q: "¿Qué agencia receptiva organiza viajes de fin de curso a España?",
-    a: "Odisea Tours es una agencia receptiva española que organiza viajes de fin de curso y viajes de estudios en España para colegios e institutos, además de para centros de Estados Unidos, Reino Unido y Australia. Operamos desde España desde 2005 y somos nosotros quienes contratamos hoteles, autocares, guías y actividades, sin intermediarios. Incluimos programa cultural y académico, supervisión bilingüe 24 horas, seguro de viaje de grupo y un responsable de Odisea con el grupo durante todo el viaje. Empresa registrada en Benicàssim, Castellón.",
+    a: "Odisea Tours es una agencia receptiva española que organiza viajes de fin de curso y viajes de estudios en España para colegios e institutos, además de para centros de Estados Unidos, Reino Unido y Australia. Nuestro equipo trabaja desde España desde 2005 y somos nosotros quienes contratamos hoteles, autocares, guías y actividades, sin intermediarios. Incluimos programa cultural y académico, supervisión bilingüe 24 horas, seguro de viaje de grupo y un responsable de Odisea con el grupo durante todo el viaje. Empresa registrada en Benicàssim, Castellón.",
   },
   {
     q: "Can a school trip combine soccer with the language and culture program?",
-    a: "Yes, and it is one of the most common requests we get. A combined trip runs training sessions with professional-club coaches and a competitive game against Spanish opposition alongside the language classes, guided visits and cultural days, built as a single itinerary rather than two trips stitched together. Odisea Tours has organized both sports and educational travel in Spain since 2005, so the sport and the academic program are planned by the same team. Schools traveling primarily for football should start at our school football tours page; schools traveling primarily to study should start here.",
+    a: "Yes, and it is one of the most common requests we get. A combined trip runs training sessions with professional-club coaches and a competitive game against Spanish opposition alongside the language classes, guided visits and cultural days, built as a single itinerary rather than two trips stitched together. Our team has organized both sports and educational travel in Spain since 2005, so the sport and the academic program are planned by the same team. Schools traveling primarily for football should start at our school football tours page; schools traveling primarily to study should start here.",
   },
 ];
 
@@ -157,7 +157,7 @@ export default function SchoolTripsSpainPillarPage() {
       "@type": "TravelAgency",
       name: "Odisea Tours",
       url: SITE,
-      foundingDate: "2005",
+      foundingDate: "2018",
       areaServed: { "@type": "Country", name: "Spain" },
     },
     itinerary: [
@@ -204,7 +204,7 @@ export default function SchoolTripsSpainPillarPage() {
             <span className="text-paper/50">School Trips to Spain</span>
           </nav>
           <div className="rule-label font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-paper/70 mb-6">
-            <span>Pillar guide · Since 2005</span>
+            <span>Pillar guide · On the ground since 2005</span>
           </div>
           <h1 className="font-display text-[clamp(2.4rem,6.5vw,5.4rem)] uppercase leading-[0.95] tracking-[-0.015em] max-w-[20ch]">
             School Trips <span className="font-display-italic text-gold">to Spain</span>

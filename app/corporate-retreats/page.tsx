@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     "Corporate retreats, company offsites and team-building trips in Spain, run end to end by a Spanish team on the ground since 2005. Venues in Madrid, Barcelona, Valencia, La Rioja and the Basque Country for groups of 8 to 120. Venue scouting, AV and translation, transfers and an on-site producer, with full budget transparency.",
   alternates: { canonical: CANONICAL },
   openGraph: {
-    title: "Corporate Retreats in Spain | Odisea Tours · Since 2005",
+    title: "Corporate Retreats in Spain | Odisea Tours",
     description:
       "Company offsites and team-building retreats in Spain for groups of 8 to 120. Venues in Madrid, Barcelona, Valencia and La Rioja, handled end to end by a Spanish team on the ground.",
     url: CANONICAL,
@@ -159,7 +159,7 @@ export default function CorporateRetreatsPage() {
             <span className="text-paper/50">Corporate Retreats in Spain</span>
           </nav>
           <div className="rule-label font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-paper/70 mb-6">
-            <span>Company offsites &amp; team building · Since 2005</span>
+            <span>Company offsites &amp; team building · On the ground since 2005</span>
           </div>
           <h1 className="font-display text-[clamp(2.4rem,6.5vw,5.4rem)] uppercase leading-[0.95] tracking-[-0.015em] max-w-[20ch]">
             Corporate Retreats <span className="font-display-italic text-gold">in Spain</span>

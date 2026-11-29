@@ -78,7 +78,7 @@ export default function Home() {
             </div>
 
             <h1 className="font-display uppercase text-[clamp(4rem,14vw,14rem)] leading-[0.82] tracking-[-0.015em]">
-              <span className="sr-only">Soccer and softball tours in Spain since 2005. Youth, school, pre-season and veterans group travel by Odisea Tours. </span>
+              <span className="sr-only">Soccer and softball tours in Spain, by a team organizing them since 2005. Youth, school, pre-season and veterans group travel by Odisea Tours. </span>
               <HeroLetters
                 text="Travel is"
                 delayStart={120}

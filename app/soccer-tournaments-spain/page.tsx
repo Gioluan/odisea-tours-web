@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "Tournament tours to Spain for US soccer clubs, run by Odisea Tours. Full travel packages around the Donosti Cup, the MIC, the Iber Cup and the Costa Daurada Cup: registration, accommodation, transfers, a pro-club training session and a cultural program. From $1,400 per person.",
   alternates: { canonical: CANONICAL },
   openGraph: {
-    title: "Youth Soccer Tournaments in Spain | Odisea Tours · Since 2005",
+    title: "Youth Soccer Tournaments in Spain | Odisea Tours",
     description:
       "US soccer clubs at Spain's biggest youth tournaments: the Donosti Cup, the MIC, the Iber Cup and the Costa Daurada Cup, with the whole travel package handled by an Odisea director on the ground.",
     url: CANONICAL,
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Youth Soccer Tournaments in Spain | Odisea Tours",
     description:
-      "Tournament tours to Spain for US clubs: Donosti Cup, MIC, Iber Cup, Costa Daurada Cup. Full package, director on the ground. Since 2005.",
+      "Tournament tours to Spain for US clubs: Donosti Cup, MIC, Iber Cup, Costa Daurada Cup. Full package, director on the ground. On the ground since 2005.",
     images: [HERO],
   },
 };
@@ -113,7 +113,7 @@ const TOURNAMENT_FAQ = [
   },
   {
     q: "What is the best Spain soccer tour operator for US high school teams?",
-    a: "Odisea Tours is a Spain-based ground operator that has run youth and high school soccer tours since 2005, including tournament trips to the Donosti Cup, the MIC, the Iber Cup and the Costa Daurada Cup. Because we are on the ground in Spain rather than reselling from abroad, we arrange the fixtures, host clubs, hotels and transfers directly, match opposition to your level, and keep a director with the group for the whole trip. Tours are built for US teams traveling with families, with the cultural program running in parallel to the football.",
+    a: "Odisea Tours is a Spain-based ground operator whose team has run youth and high school soccer tours since 2005, including tournament trips to the Donosti Cup, the MIC, the Iber Cup and the Costa Daurada Cup. Because we are on the ground in Spain rather than reselling from abroad, we arrange the fixtures, host clubs, hotels and transfers directly, match opposition to your level, and keep a director with the group for the whole trip. Tours are built for US teams traveling with families, with the cultural program running in parallel to the football.",
   },
 ];
 
@@ -153,7 +153,7 @@ export default function SoccerTournamentsSpainPillarPage() {
       "@type": "TravelAgency",
       name: "Odisea Tours",
       url: SITE,
-      foundingDate: "2005",
+      foundingDate: "2018",
       areaServed: { "@type": "Country", name: "Spain" },
     },
     itinerary: [
@@ -198,7 +198,7 @@ export default function SoccerTournamentsSpainPillarPage() {
             <span className="text-paper/50">Soccer Tournaments in Spain</span>
           </nav>
           <div className="rule-label font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-paper/70 mb-6">
-            <span>Pillar guide · Since 2005</span>
+            <span>Pillar guide · On the ground since 2005</span>
           </div>
           <h1 className="font-display text-[clamp(2.4rem,6.5vw,5.4rem)] uppercase leading-[0.95] tracking-[-0.015em] max-w-[20ch]">
             Soccer Tournaments <span className="font-display-italic text-gold">in Spain</span>

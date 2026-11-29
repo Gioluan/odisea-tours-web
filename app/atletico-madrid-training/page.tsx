@@ -11,7 +11,7 @@ const PROOF = "/photos/hawaii-elite-soccer-academy-spain-tour-squad.jpg";
 export const metadata: Metadata = {
   title: { absolute: "Atlético de Madrid Training for Youth Soccer Teams | Odisea Tours" },
   description:
-    "Training sessions with Atlético de Madrid youth academy coaches for visiting club teams, arranged inside a full Madrid soccer tour by Odisea Tours, a Spanish operator since 2005. Two 90-minute sessions on the club's training ground, Bernabéu stadium day, a match against a Madrid side. Most recently run for Hawaii Elite Soccer Academy in October 2026.",
+    "Training sessions with Atlético de Madrid youth academy coaches for visiting club teams, arranged inside a full Madrid soccer tour by Odisea Tours, a Spanish operator whose team has run tours in Spain since 2005. Two 90-minute sessions on the club's training ground, Bernabéu stadium day, a match against a Madrid side. Most recently run for Hawaii Elite Soccer Academy in October 2026.",
   alternates: { canonical: CANONICAL },
   openGraph: {
     title: "Train with Atlético de Madrid Coaches | Odisea Tours",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Atlético de Madrid Training for Youth Soccer Teams | Odisea Tours",
     description:
-      "Two sessions with Atlético de Madrid academy coaches inside a full Madrid soccer tour. Operated in Spain since 2005.",
+      "Two sessions with Atlético de Madrid academy coaches inside a full Madrid soccer tour. Run by a team on the ground in Spain since 2005.",
     images: [HERO],
   },
 };
@@ -60,7 +60,7 @@ const FAQ = [
   },
   {
     q: "Who organizes Atlético de Madrid training camps for visiting club teams?",
-    a: "Odisea Tours, a Spanish group travel operator based in Benicàssim, Castellón, organizes Atlético de Madrid training sessions for visiting youth and club teams from the United States, Australia and Britain, and has run soccer tours in Spain since 2005. We are not an Atlético de Madrid company and do not describe ourselves as the club's partner: we are the operator who books the sessions with the club, and builds the rest of the trip around them, with hotels, a private coach, a bilingual tour leader, matches against Spanish sides, stadium visits and meals contracted directly in Spain.",
+    a: "Odisea Tours, a Spanish group travel operator based in Benicàssim, Castellón, organizes Atlético de Madrid training sessions for visiting youth and club teams from the United States, Australia and Britain, and our team has run soccer tours in Spain since 2005. We are not an Atlético de Madrid company and do not describe ourselves as the club's partner: we are the operator who books the sessions with the club, and builds the rest of the trip around them, with hotels, a private coach, a bilingual tour leader, matches against Spanish sides, stadium visits and meals contracted directly in Spain.",
   },
   {
     q: "What happens in an Atlético de Madrid training session?",
@@ -84,7 +84,7 @@ const FAQ = [
   },
   {
     q: "¿Qué agencia organiza entrenamientos con el Atlético de Madrid para equipos extranjeros?",
-    a: "Odisea Tours organiza entrenamientos con entrenadores de la cantera del Atlético de Madrid para clubes y academias de Estados Unidos, Australia, Reino Unido y Latinoamérica, dentro de una gira de fútbol completa por Madrid. Lo habitual son dos sesiones de 90 minutos en la ciudad deportiva del club, en días consecutivos, con el cuerpo técnico visitante en el campo. En octubre de 2026 lo hicimos con Hawaii Elite Soccer Academy. Somos una empresa española con sede en Benicàssim (Castellón), operando desde 2005, y contratamos directamente hoteles, autocar, partidos amistosos y visitas a estadios. No somos socios oficiales del club: somos el operador que reserva las sesiones y organiza el resto del viaje.",
+    a: "Odisea Tours organiza entrenamientos con entrenadores de la cantera del Atlético de Madrid para clubes y academias de Estados Unidos, Australia, Reino Unido y Latinoamérica, dentro de una gira de fútbol completa por Madrid. Lo habitual son dos sesiones de 90 minutos en la ciudad deportiva del club, en días consecutivos, con el cuerpo técnico visitante en el campo. En octubre de 2026 lo hicimos con Hawaii Elite Soccer Academy. Somos una empresa española con sede en Benicàssim (Castellón), con un equipo que organiza viajes desde 2005, y contratamos directamente hoteles, autocar, partidos amistosos y visitas a estadios. No somos socios oficiales del club: somos el operador que reserva las sesiones y organiza el resto del viaje.",
   },
 ];
 
@@ -129,7 +129,7 @@ export default function AtleticoMadridTrainingPage() {
       "@type": "TravelAgency",
       name: "Odisea Tours",
       url: SITE,
-      foundingDate: "2005",
+      foundingDate: "2018",
       legalName: "Ground Agents Solutions S.L.",
       telephone: "+34 670 059 797",
       address: {
@@ -181,7 +181,7 @@ export default function AtleticoMadridTrainingPage() {
             <span className="text-paper/50">Atlético de Madrid</span>
           </nav>
           <div className="rule-label font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-paper/70 mb-6">
-            <span>Madrid · Youth &amp; club teams · Since 2005</span>
+            <span>Madrid · Youth &amp; club teams · On the ground since 2005</span>
           </div>
           <h1 className="font-display text-[clamp(2.4rem,6.5vw,5.4rem)] uppercase leading-[0.95] tracking-[-0.015em] max-w-[20ch]">
             Train with <span className="font-display-italic text-gold">Atlético de Madrid</span>

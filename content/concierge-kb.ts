@@ -32,7 +32,7 @@ export function buildTourKB(): string {
 }
 
 export const ABOUT_ODISEA = `Odisea Tours is a Spain-based group travel company running sport, school,
-cultural and culinary tours across Spain since 2005. It operates under Ground Agents Solutions S.L.
+cultural and culinary tours across Spain. The company was founded in 2018 and its team has run tours since 2005. It operates under Ground Agents Solutions S.L.
 The founder and director is Juan Sanchez. The team is remote-first, based in Castellón, with trip
 leaders on the ground in Madrid, Barcelona and Valencia. Primary markets are the USA and Australia.
 Every tour is private and fully custom-built for the group: you tell Odisea your dates, group size

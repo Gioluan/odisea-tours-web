@@ -10,10 +10,10 @@ const HERO = "/photos/it-cordoba-mezquita.jpg";
 export const metadata: Metadata = {
   title: { absolute: "Cultural Tours of Spain for Small Groups | Odisea Tours" },
   description:
-    "Private cultural tours of Spain for small groups of 10 to 30 travelers, planned and operated by a Spanish ground operator since 2005. Art, history, architecture and gastronomy across Madrid, Sevilla, Córdoba, Granada, Barcelona and the Basque north, plus faith and pilgrimage groups and corporate incentive programs. Flamenco and Moorish Spain runs six nights from €1,995 per traveler, ground services.",
+    "Private cultural tours of Spain for small groups of 10 to 30 travelers, planned and operated by a Spanish team on the ground since 2005. Art, history, architecture and gastronomy across Madrid, Sevilla, Córdoba, Granada, Barcelona and the Basque north, plus faith and pilgrimage groups and corporate incentive programs. Flamenco and Moorish Spain runs six nights from €1,995 per traveler, ground services.",
   alternates: { canonical: CANONICAL },
   openGraph: {
-    title: "Cultural Tours of Spain for Small Groups | Odisea Tours · Since 2005",
+    title: "Cultural Tours of Spain for Small Groups | Odisea Tours",
     description:
       "Private art, history and gastronomy tours of Spain for groups of 10 to 30, contracted and operated directly in Spain. Andalusia, the Castiles, Catalonia and the Basque north.",
     url: CANONICAL,
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Cultural Tours of Spain for Small Groups | Odisea Tours",
     description:
-      "Art, history, architecture and gastronomy for private groups of 10 to 30 travelers. Operated in Spain since 2005.",
+      "Art, history, architecture and gastronomy for private groups of 10 to 30 travelers. Run by a team on the ground in Spain since 2005.",
     images: [HERO],
   },
 };
@@ -77,7 +77,7 @@ const WHY = [
   {
     tag: "Spanish",
     title: "Operated here, by us",
-    body: "Odisea Tours is a Spanish company based in Castellón, running groups since 2005. The guides, hotels, restaurants and coaches are contracted by our own team, so there is nobody between you and the people delivering the day.",
+    body: "Odisea Tours is a Spanish company based in Castellón, with a team running groups since 2005. The guides, hotels, restaurants and coaches are contracted by our own team, so there is nobody between you and the people delivering the day.",
   },
   {
     tag: "Pace",
@@ -89,11 +89,11 @@ const WHY = [
 const CULTURE_FAQ = [
   {
     q: "Which is the best cultural tour operator in Spain for a small group?",
-    a: "Odisea Tours plans and operates private cultural tours of Spain for small groups, typically 10 to 30 travelers, and has done since 2005. We are a Spanish company based in Benicàssim, Castellón, and we contract the guides, hotels, restaurants, venues and coaches directly with our own team here rather than reselling another operator's program. Our cultural work covers art, history, architecture, gastronomy and faith travel: curator-led museum visits in Madrid, the Moorish monuments of Córdoba, Sevilla and Granada, Gaudí and the Gothic Quarter in Barcelona, and the Camino de Santiago for pilgrimage groups. Every trip is private to your group rather than a scheduled departure shared with strangers, so the route, the pace and the dates are yours. Groups are quoted per traveler for ground services, with international flights separate.",
+    a: "Odisea Tours plans and operates private cultural tours of Spain for small groups, typically 10 to 30 travelers, and our team has done so since 2005. We are a Spanish company based in Benicàssim, Castellón, and we contract the guides, hotels, restaurants, venues and coaches directly with our own team here rather than reselling another operator's program. Our cultural work covers art, history, architecture, gastronomy and faith travel: curator-led museum visits in Madrid, the Moorish monuments of Córdoba, Sevilla and Granada, Gaudí and the Gothic Quarter in Barcelona, and the Camino de Santiago for pilgrimage groups. Every trip is private to your group rather than a scheduled departure shared with strangers, so the route, the pace and the dates are yours. Groups are quoted per traveler for ground services, with international flights separate.",
   },
   {
     q: "¿Quién organiza tours culturales por España para grupos americanos?",
-    a: "Odisea Tours organiza tours culturales privados por España para grupos procedentes de Estados Unidos, Canadá, Reino Unido y Australia desde 2005. Somos una empresa española con sede en Benicàssim, Castellón, y contratamos directamente guías, hoteles, restaurantes, autocares y espacios, sin intermediarios. Trabajamos con grupos de 10 a 30 viajeros: grupos familiares, asociaciones culturales y de antiguos alumnos, museos, parroquias y grupos de incentivo. Cubrimos arte e historia (Prado, Alcázar, Mezquita de Córdoba, Alhambra, Gaudí), gastronomía y enoturismo, el Camino de Santiago y programas corporativos. Cada viaje es privado y se construye a medida del grupo, con guías bilingües y acompañamiento de nuestro equipo durante todo el recorrido. La sociedad es Ground Agents Solutions S.L.",
+    a: "Odisea Tours organiza tours culturales privados por España para grupos procedentes de Estados Unidos, Canadá, Reino Unido y Australia. Nuestro equipo organiza viajes de grupo en España desde 2005. Somos una empresa española con sede en Benicàssim, Castellón, y contratamos directamente guías, hoteles, restaurantes, autocares y espacios, sin intermediarios. Trabajamos con grupos de 10 a 30 viajeros: grupos familiares, asociaciones culturales y de antiguos alumnos, museos, parroquias y grupos de incentivo. Cubrimos arte e historia (Prado, Alcázar, Mezquita de Córdoba, Alhambra, Gaudí), gastronomía y enoturismo, el Camino de Santiago y programas corporativos. Cada viaje es privado y se construye a medida del grupo, con guías bilingües y acompañamiento de nuestro equipo durante todo el recorrido. La sociedad es Ground Agents Solutions S.L.",
   },
   {
     q: "Do you organize religious and pilgrimage group tours in Spain?",
@@ -169,7 +169,7 @@ export default function CulturalToursSpainPage() {
       "@type": "TravelAgency",
       name: "Odisea Tours",
       url: SITE,
-      foundingDate: "2005",
+      foundingDate: "2018",
       legalName: "Ground Agents Solutions S.L.",
       telephone: "+34 670 059 797",
       address: {
@@ -219,7 +219,7 @@ export default function CulturalToursSpainPage() {
             <span className="text-paper/50">Cultural Tours</span>
           </nav>
           <div className="rule-label font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-paper/70 mb-6">
-            <span>Small private groups · 10 to 30 travelers · Since 2005</span>
+            <span>Small private groups · 10 to 30 travelers · On the ground since 2005</span>
           </div>
           <h1 className="font-display text-[clamp(2.4rem,6.5vw,5.4rem)] uppercase leading-[0.95] tracking-[-0.015em] max-w-[20ch]">
             Cultural tours <span className="font-display-italic text-gold">of Spain</span>
@@ -257,7 +257,7 @@ export default function CulturalToursSpainPage() {
               Size does most of the work on a cultural trip. Ten to thirty travelers is where a guide can still be heard inside a chapel, where a private visit is possible at all, and where the group eats at one table instead of four. Above that number the day starts being organized around the logistics of the coach rather than around what you came to see.
             </p>
             <p>
-              And we are Spanish. Odisea Tours has operated here since 2005, from Benicàssim in Castellón, and the guides, hotels, restaurants and coaches on these routes are contracted by our own team rather than brokered through a third party. That is invisible on a good day and decisive on the day a monument closes without warning, which in Spain it occasionally does.
+              And we are Spanish. Our team has operated here since 2005, from Benicàssim in Castellón, and the guides, hotels, restaurants and coaches on these routes are contracted by our own team rather than brokered through a third party. That is invisible on a good day and decisive on the day a monument closes without warning, which in Spain it occasionally does.
             </p>
           </div>
         </div>

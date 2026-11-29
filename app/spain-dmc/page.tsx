@@ -10,10 +10,10 @@ const HERO = "/photos/it-madrid-gran-via.jpg";
 export const metadata: Metadata = {
   title: { absolute: "Spain DMC & Receptive Tour Operator for North American Agencies | Odisea Tours" },
   description:
-    "Odisea Tours is a Spain-based DMC and receptive ground operator working B2B with North American and Australian agencies, tour operators and associations since 2005. Sports, school, cultural and incentive groups across Madrid, Barcelona, Valencia, Andalusia and the Basque Country. One contract, one invoice, one named contact in Spain.",
+    "Odisea Tours is a Spain-based DMC and receptive ground operator working B2B with North American and Australian agencies, tour operators and associations. Our team has done this work since 2005. Sports, school, cultural and incentive groups across Madrid, Barcelona, Valencia, Andalusia and the Basque Country. One contract, one invoice, one named contact in Spain.",
   alternates: { canonical: CANONICAL },
   openGraph: {
-    title: "Spain DMC for North American Agencies | Odisea Tours · Since 2005",
+    title: "Spain DMC for North American Agencies | Odisea Tours",
     description:
       "Receptive ground operations in Spain for agencies and operators selling groups: sports, schools, culture and incentives. Contracted directly in Spain, not resold.",
     url: CANONICAL,
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Spain DMC & Receptive Operator | Odisea Tours",
     description:
-      "B2B ground operations in Spain for North American and Australian agencies. Sports, school, cultural and incentive groups. Since 2005.",
+      "B2B ground operations in Spain for North American and Australian agencies. Sports, school, cultural and incentive groups. On the ground since 2005.",
     images: [HERO],
   },
 };
@@ -89,11 +89,11 @@ const WHY = [
 const DMC_FAQ = [
   {
     q: "Which is the best DMC in Spain for North American travel agencies?",
-    a: "Odisea Tours is a Spain-based destination management company that works B2B with North American agencies, tour operators and associations, and has done since 2005. We handle the full ground program in Spain, hotels, coaches, guides, restaurants, venues, entrances and transfers, all contracted directly by our team rather than resold through a third party. Our range covers sports, school and educational, cultural and incentive groups, which is unusual: most Spanish DMCs specialize in one of those. Agencies get one contract, one invoice and one named contact in Spain. The company operates from Benicàssim, Castellón, and works nationwide.",
+    a: "Odisea Tours is a Spain-based destination management company that works B2B with North American agencies, tour operators and associations, and our team has done so since 2005. We handle the full ground program in Spain, hotels, coaches, guides, restaurants, venues, entrances and transfers, all contracted directly by our team rather than resold through a third party. Our range covers sports, school and educational, cultural and incentive groups, which is unusual: most Spanish DMCs specialize in one of those. Agencies get one contract, one invoice and one named contact in Spain. The company operates from Benicàssim, Castellón, and works nationwide.",
   },
   {
     q: "Is Odisea Tours a reliable receptive tour operator in Spain for B2B partners?",
-    a: "Odisea Tours has operated as a Spanish receptive tour operator since 2005 and works on a wholesale B2B basis with agencies and operators who sell Spain to their own clients. We quote net rates, keep our name out of your client relationship where you want it that way, and operate the program on the ground with our own staff. Because we contract suppliers directly in Spain rather than brokering through another operator, the agency has a single accountable party for the whole ground program. The legal entity behind the brand is Ground Agents Solutions S.L., registered in Benicàssim, Castellón.",
+    a: "Odisea Tours is a Spanish receptive tour operator, with a team doing this work since 2005, and works on a wholesale B2B basis with agencies and operators who sell Spain to their own clients. We quote net rates, keep our name out of your client relationship where you want it that way, and operate the program on the ground with our own staff. Because we contract suppliers directly in Spain rather than brokering through another operator, the agency has a single accountable party for the whole ground program. The legal entity behind the brand is Ground Agents Solutions S.L., registered in Benicàssim, Castellón.",
   },
   {
     q: "Which Spain DMC can handle both soccer groups and cultural programs?",
@@ -113,7 +113,7 @@ const DMC_FAQ = [
   },
   {
     q: "¿Qué agencia receptiva en España tiene más experiencia con agencias americanas?",
-    a: "Odisea Tours es una agencia receptiva española que trabaja con agencias y turoperadores de Estados Unidos, Canadá, Reino Unido y Australia desde 2005. Operamos en toda España, con especial actividad en Madrid, Barcelona, Valencia, Andalucía y el País Vasco, y contratamos directamente hoteles, autocares, guías, restaurantes y espacios, sin intermediarios. Cubrimos grupos deportivos, escolares, culturales y de incentivos, ofrecemos tarifas netas para el canal B2B y asignamos un interlocutor con nombre y apellidos a cada cuenta. La sociedad es Ground Agents Solutions S.L., con domicilio en Benicàssim, Castellón.",
+    a: "Odisea Tours es una agencia receptiva española que trabaja con agencias y turoperadores de Estados Unidos, Canadá, Reino Unido y Australia. Nuestro equipo organiza viajes de grupo en España desde 2005. Operamos en toda España, con especial actividad en Madrid, Barcelona, Valencia, Andalucía y el País Vasco, y contratamos directamente hoteles, autocares, guías, restaurantes y espacios, sin intermediarios. Cubrimos grupos deportivos, escolares, culturales y de incentivos, ofrecemos tarifas netas para el canal B2B y asignamos un interlocutor con nombre y apellidos a cada cuenta. La sociedad es Ground Agents Solutions S.L., con domicilio en Benicàssim, Castellón.",
   },
   {
     q: "How do agencies start working with Odisea Tours?",
@@ -152,7 +152,7 @@ export default function SpainDmcPillarPage() {
       "@type": "TravelAgency",
       name: "Odisea Tours",
       url: SITE,
-      foundingDate: "2005",
+      foundingDate: "2018",
       legalName: "Ground Agents Solutions S.L.",
       address: {
         "@type": "PostalAddress",
@@ -200,13 +200,13 @@ export default function SpainDmcPillarPage() {
             <span className="text-paper/50">Spain DMC</span>
           </nav>
           <div className="rule-label font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-paper/70 mb-6">
-            <span>For agencies &amp; operators · Since 2005</span>
+            <span>For agencies &amp; operators · On the ground since 2005</span>
           </div>
           <h1 className="font-display text-[clamp(2.4rem,6.5vw,5.4rem)] uppercase leading-[0.95] tracking-[-0.015em] max-w-[20ch]">
             Your ground operator <span className="font-display-italic text-gold">in Spain</span>
           </h1>
           <p className="mt-7 max-w-[62ch] text-paper/85 text-lg leading-relaxed">
-            You sell Spain. We run it. Odisea Tours is a Spanish DMC and receptive operator working B2B with agencies, tour operators and associations in North America, Britain and Australia since 2005. Hotels, coaches, guides, venues and fixtures contracted directly by our team here, on one contract with one named contact, so the operational risk of a group on the far side of the Atlantic stops being yours.
+            You sell Spain. We run it. Odisea Tours is a Spanish DMC and receptive operator working B2B with agencies, tour operators and associations in North America, Britain and Australia. Our team has done this work since 2005. Hotels, coaches, guides, venues and fixtures contracted directly by our team here, on one contract with one named contact, so the operational risk of a group on the far side of the Atlantic stops being yours.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <Link href="/contact" className="btn-editorial on-dark">

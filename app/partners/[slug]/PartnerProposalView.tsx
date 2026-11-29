@@ -196,7 +196,7 @@ export default function PartnerProposalView({ proposal }: { proposal: PartnerPro
             </div>
             <div className="stamp text-paper/80 hidden md:inline-flex">
               <div>
-                <div>EST.</div>
+                <div>SINCE</div>
                 <div className="font-display text-base mt-0.5">2005</div>
                 <div>20 YEARS</div>
               </div>
@@ -403,7 +403,7 @@ export default function PartnerProposalView({ proposal }: { proposal: PartnerPro
       {/* FOOTER */}
       <footer className="bg-ink text-paper py-6 px-6 md:px-10">
         <div className="max-w-[1200px] mx-auto flex justify-between gap-4 flex-wrap font-mono-editorial text-[0.62rem] tracking-[0.28em] uppercase">
-          <div>Odisea Tours · Since 2005</div>
+          <div>Odisea Tours · Organizing tours since 2005</div>
           <div className="text-paper/60">Prepared for {proposal.partner_name} · Confidential · Partner use only</div>
         </div>
       </footer>

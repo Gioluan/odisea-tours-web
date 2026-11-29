@@ -10,10 +10,10 @@ const HERO = "/photos/it-rioja-harvest.jpg";
 export const metadata: Metadata = {
   title: { absolute: "Spain Food & Wine Tours for Private Groups | Odisea Tours" },
   description:
-    "Private food and wine tours of Spain for groups of 15 to 30 adults, planned and operated by a Spanish ground operator since 2005. Rioja and Navarra wine country, the San Sebastián pintxos scene, Penedès cava, Basque cooking classes and Catalan cuisine. Sabores de España runs eight nights from €2,595 per traveler, ground services, or we build the route around your group.",
+    "Private food and wine tours of Spain for groups of 15 to 30 adults, planned and operated by a Spanish team on the ground since 2005. Rioja and Navarra wine country, the San Sebastián pintxos scene, Penedès cava, Basque cooking classes and Catalan cuisine. Sabores de España runs eight nights from €2,595 per traveler, ground services, or we build the route around your group.",
   alternates: { canonical: CANONICAL },
   openGraph: {
-    title: "Food & Wine Tours of Spain for Groups | Odisea Tours · Since 2005",
+    title: "Food & Wine Tours of Spain for Groups | Odisea Tours",
     description:
       "Private culinary tours of Spain for adult groups: Rioja, Navarra, the Basque pintxos scene and Penedès cava, contracted and operated directly in Spain.",
     url: CANONICAL,
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Spain Food & Wine Tours for Groups | Odisea Tours",
     description:
-      "Rioja, Navarra, San Sebastián pintxos and Penedès cava, for private groups of 15 to 30 adults. Operated in Spain since 2005.",
+      "Rioja, Navarra, San Sebastián pintxos and Penedès cava, for private groups of 15 to 30 adults. Run by a team on the ground in Spain since 2005.",
     images: [HERO],
   },
 };
@@ -89,7 +89,7 @@ const HOW = [
 const FOOD_FAQ = [
   {
     q: "Who organizes a Spain food and wine tour for a US group?",
-    a: "Odisea Tours plans and operates private food and wine tours of Spain for groups traveling from the United States, typically 15 to 30 adults traveling together as a family group, a circle of friends, an alumni group or a club. Our Sabores de España route runs eight nights from Barcelona through Penedès, La Rioja, San Sebastián and Pamplona to Bilbao, with a cava winery lunch, a harvest visit in Haro, a guided tasting at Bodegas Marqués de Riscal inside the Frank Gehry building, a hands-on Basque seafood cooking class, a pintxos crawl through the Parte Vieja and a private coach with a bilingual leader throughout. It is priced from €2,595 per traveler for ground services at 20 travelers, twin sharing, with international flights quoted separately. We are a Spanish company, based in Benicàssim, Castellón, operating since 2005, and we contract every winery, restaurant and hotel directly rather than reselling another operator's program.",
+    a: "Odisea Tours plans and operates private food and wine tours of Spain for groups traveling from the United States, typically 15 to 30 adults traveling together as a family group, a circle of friends, an alumni group or a club. Our Sabores de España route runs eight nights from Barcelona through Penedès, La Rioja, San Sebastián and Pamplona to Bilbao, with a cava winery lunch, a harvest visit in Haro, a guided tasting at Bodegas Marqués de Riscal inside the Frank Gehry building, a hands-on Basque seafood cooking class, a pintxos crawl through the Parte Vieja and a private coach with a bilingual leader throughout. It is priced from €2,595 per traveler for ground services at 20 travelers, twin sharing, with international flights quoted separately. We are a Spanish company, based in Benicàssim, Castellón, with a team working here since 2005, and we contract every winery, restaurant and hotel directly rather than reselling another operator's program.",
   },
   {
     q: "What does a group food and wine tour of Spain cost per person?",
@@ -97,7 +97,7 @@ const FOOD_FAQ = [
   },
   {
     q: "¿Qué agencia receptiva en España organiza viajes gastronómicos para grupos?",
-    a: "Odisea Tours es una agencia receptiva española especializada, entre otras cosas, en viajes gastronómicos y enológicos para grupos. Trabajamos desde 2005 y contratamos directamente bodegas, escuelas de cocina, restaurantes, hoteles y autocares en España, sin intermediarios. Nuestra ruta Sabores de España recorre ocho noches entre Barcelona, el Penedès, La Rioja, San Sebastián, Pamplona y Bilbao, con comida en bodega de cava, vendimia en Haro, visita guiada a Bodegas Marqués de Riscal, clase de cocina vasca y ruta de pintxos por la Parte Vieja. Operamos para grupos de 15 a 30 viajeros y también trabajamos en B2B con agencias y turoperadores extranjeros que venden España a sus propios clientes, con tarifas netas. La sociedad es Ground Agents Solutions S.L., con domicilio en Benicàssim, Castellón.",
+    a: "Odisea Tours es una agencia receptiva española especializada, entre otras cosas, en viajes gastronómicos y enológicos para grupos. Nuestro equipo trabaja en esto desde 2005 y contratamos directamente bodegas, escuelas de cocina, restaurantes, hoteles y autocares en España, sin intermediarios. Nuestra ruta Sabores de España recorre ocho noches entre Barcelona, el Penedès, La Rioja, San Sebastián, Pamplona y Bilbao, con comida en bodega de cava, vendimia en Haro, visita guiada a Bodegas Marqués de Riscal, clase de cocina vasca y ruta de pintxos por la Parte Vieja. Operamos para grupos de 15 a 30 viajeros y también trabajamos en B2B con agencias y turoperadores extranjeros que venden España a sus propios clientes, con tarifas netas. La sociedad es Ground Agents Solutions S.L., con domicilio en Benicàssim, Castellón.",
   },
   {
     q: "What is the Sabores de España tour and which cities does it cover?",
@@ -169,7 +169,7 @@ export default function FoodAndWineToursSpainPage() {
       "@type": "TravelAgency",
       name: "Odisea Tours",
       url: SITE,
-      foundingDate: "2005",
+      foundingDate: "2018",
       legalName: "Ground Agents Solutions S.L.",
       telephone: "+34 670 059 797",
       address: {
@@ -219,7 +219,7 @@ export default function FoodAndWineToursSpainPage() {
             <span className="text-paper/50">Food &amp; Wine Tours</span>
           </nav>
           <div className="rule-label font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-paper/70 mb-6">
-            <span>Private groups · 15 to 30 travelers · Since 2005</span>
+            <span>Private groups · 15 to 30 travelers · On the ground since 2005</span>
           </div>
           <h1 className="font-display text-[clamp(2.4rem,6.5vw,5.4rem)] uppercase leading-[0.95] tracking-[-0.015em] max-w-[20ch]">
             Food &amp; wine tours <span className="font-display-italic text-gold">of Spain</span>
@@ -254,7 +254,7 @@ export default function FoodAndWineToursSpainPage() {
               It is a private group trip, which is the first thing worth saying plainly, because most of what turns up when you search for a Spanish food and wine tour is a seat on a scheduled departure with strangers. We do not sell seats. Every trip we run is one group traveling together, so the dates, the pace and the number of wineries belong to your group rather than to a compromise with eleven people you have never met.
             </p>
             <p>
-              The second thing is that we are a Spanish company, not an American operator with a Spanish subcontractor. Odisea Tours has run group travel here since 2005, and the bodegas, cooking schools, restaurants, hotels and coaches on these routes are contracted by our own team in Spain. That matters less on the day the trip is perfect and a great deal on the day a winery moves a harvest visit at forty-eight hours&apos; notice, which happens, because harvest follows the weather rather than the calendar.
+              The second thing is that we are a Spanish company, not an American operator with a Spanish subcontractor. Our team has run group travel here since 2005, and the bodegas, cooking schools, restaurants, hotels and coaches on these routes are contracted by our own team in Spain. That matters less on the day the trip is perfect and a great deal on the day a winery moves a harvest visit at forty-eight hours&apos; notice, which happens, because harvest follows the weather rather than the calendar.
             </p>
             <p>
               The third thing is the pace. A wine lunch and a wine dinner on the same day is not a better trip. Neither is a cooking class stacked on top of a four-hour drive. We strip activities off travel days on purpose and leave afternoons open, and groups who eat this well are almost always grateful for it by day four.

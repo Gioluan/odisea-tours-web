@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "Softball tours to Spain run by Odisea Tours. Four competitive games against established Spanish clubs across Madrid, Valencia and Barcelona, woven into a real cultural trip for US teams and their families. From $1,700 per person.",
   alternates: { canonical: CANONICAL },
   openGraph: {
-    title: "Softball Tours in Spain | Odisea Tours · Since 2005",
+    title: "Softball Tours in Spain | Odisea Tours",
     description:
       "A real softball tour to Spain for US teams: four games against Spanish clubs in Madrid, Valencia and Barcelona, full cultural program for traveling families, an Odisea director on the ground for the whole trip.",
     url: CANONICAL,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Softball Tours in Spain | Odisea Tours",
     description:
-      "Softball tours to Spain for US teams and families. Four games against Spanish clubs across Madrid, Valencia and Barcelona. Since 2005.",
+      "Softball tours to Spain for US teams and families. Four games against Spanish clubs across Madrid, Valencia and Barcelona. On the ground since 2005.",
     images: [HERO],
   },
 };
@@ -209,7 +209,7 @@ export default function SoftballToursSpainPillarPage() {
             <span className="text-paper/50">Softball Tours in Spain</span>
           </nav>
           <div className="rule-label font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-paper/70 mb-6">
-            <span>Pillar guide · Since 2005</span>
+            <span>Pillar guide · On the ground since 2005</span>
           </div>
           <h1 className="font-display text-[clamp(2.4rem,6.5vw,5.4rem)] uppercase leading-[0.95] tracking-[-0.015em] max-w-[20ch]">
             Softball Tours <span className="font-display-italic text-gold">in Spain</span>
@@ -486,7 +486,7 @@ export default function SoftballToursSpainPillarPage() {
           <div className="mt-12 grid md:grid-cols-3 gap-6">
             <div className="border border-ink/15 p-7">
               <div className="font-display text-4xl text-gold-deep">2005</div>
-              <div className="mt-3 font-mono-editorial text-[0.6rem] tracking-[0.26em] uppercase text-ink/55">Founded</div>
+              <div className="mt-3 font-mono-editorial text-[0.6rem] tracking-[0.26em] uppercase text-ink/55">First tour</div>
               <p className="mt-4 text-ink-soft leading-relaxed text-[0.97rem]">
                 Twenty years building group sport tours in Spain. Softball is the newest version of that work, built on the same template we trust for our other tours.
               </p>

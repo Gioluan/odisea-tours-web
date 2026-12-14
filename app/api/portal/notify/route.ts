@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { Resend } from "resend";
-import { verifyFirebaseToken } from "@/lib/firebase-token";
+import { verifyFirebaseToken, STAFF_UIDS } from "@/lib/firebase-token";
+import { verifyPortalSession } from "@/lib/portal-session";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -13,8 +14,11 @@ export const dynamic = "force-dynamic";
  *
  * Deliberately NOT a general send endpoint: the recipient is fixed to
  * Odisea's own inbox, so the worst a caller can do is email us. Requires a
- * Firebase ID token from the portal's anonymous session, the portal origin,
- * and caps the text length and the rate per sender.
+ * Firebase ID token whose portal session holds a valid access code for the
+ * tour (portalSessions/{uid}, checked against Firestore with the caller's own
+ * token), the portal origin, and caps the text length and the rate per sender.
+ * Tour and family names are read from the CRM, not taken from the caller.
+ * 14-Dec-2026: an outside test showed any bare anonymous session was enough.
  */
 
 const NOTIFY_TO = "juan@odisea-tours.com";
@@ -69,12 +73,25 @@ export async function POST(req: NextRequest) {
   } catch {
     return cors(NextResponse.json({ error: "Invalid JSON" }, { status: 400 }));
   }
-  const clip = (v: unknown, n: number) => String(v ?? "").replace(/[\r\n]+/g, " ").slice(0, n);
-  const from = clip(body.from, 120) || "A family";
-  const tourName = clip(body.tourName, 160) || "a tour";
-  const kind = body.kind === "club" ? "organiser" : "family";
   const text = String(body.text ?? "").slice(0, 2000);
   if (!text.trim()) return cors(NextResponse.json({ error: "Empty" }, { status: 400 }));
+  const tourId = String(body.tourId ?? "");
+
+  const idToken = (req.headers.get("authorization") || "").replace(/^Bearer\s+/i, "");
+  const clip = (v: unknown, n: number) => String(v ?? "").replace(/[\r\n]+/g, " ").slice(0, n);
+  let from: string, tourName: string, kind: string;
+  if (STAFF_UIDS.has(token.uid)) {
+    from = clip(body.from, 120) || "Odisea";
+    tourName = clip(body.tourName, 160) || "a tour";
+    kind = body.kind === "club" ? "organiser" : "family";
+  } else {
+    let session = null;
+    try { session = await verifyPortalSession(token.uid, idToken, tourId); } catch { session = null; }
+    if (!session) return cors(NextResponse.json({ error: "No portal session for this tour" }, { status: 403 }));
+    kind = session.kind === "family" ? "family" : session.kind === "guide" ? "guide" : "organiser";
+    tourName = clip(session.tourName, 160);
+    from = clip(session.familyName || (session.kind === "family" ? "A family" : session.kind === "guide" ? "Guide" : "Club organiser"), 120);
+  }
 
   const esc = (s: string) => s.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]!));
   const subject = `Portal message from ${from} (${tourName})`;

@@ -350,9 +350,9 @@ export default function SchoolTripsSpainPillarPage() {
         italicTail="in Spain."
         intro="The operator's view of running a school group in Spain: what makes a language program actually work, how the safety framework is built, and what a department should ask before it signs anything."
         slugs={[
+          "taking-30-students-to-spain-counselor-guide",
           "educational-school-trips-to-spain-guide",
-          "youth-soccer-tours-to-spain-complete-guide",
-          "best-time-of-year-for-a-youth-soccer-tour-to-spain",
+          "visa-entry-requirements-spain-us-groups",
         ]}
       />
 

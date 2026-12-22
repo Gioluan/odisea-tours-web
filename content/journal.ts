@@ -1834,7 +1834,7 @@ export const POSTS: Post[] = [
       "**Day 1, Madrid.** Arrival, transfer by private coach, a short walk and a welcome dinner. Nothing else. Everyone is tired.",
       "**Day 2, Madrid.** Guided walk through the historic center in the morning. The Prado in the afternoon, with a small number of paintings chosen for the class.",
       "**Day 3, Toledo.** Day trip by private coach to a city where Christian, Muslim and Jewish history share the same streets.",
-      "![The old city of Toledo above the river, a day trip from Madrid](/photos/it-toledo-skyline.jpg)",
+      "![Rooftops of Toledo, a day trip from Madrid](/photos/it-toledo-skyline.jpg)",
       "**Day 4, Madrid to Valencia.** Travel day by private coach. Check in, rest and dinner together. We keep long travel days free of visits.",
       "**Day 5, Valencia.** The old town and the Central Market, where students buy something with a budget and only Spanish. In the afternoon, the City of Arts and Sciences from the outside.",
       "**Day 6, Valencia.** A cooking workshop where the group makes and eats its own lunch, then time by the sea and a last evening together.",

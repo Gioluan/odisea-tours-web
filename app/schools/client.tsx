@@ -53,7 +53,7 @@ const EXPERIENCES = [
 ];
 
 const WHY_SAFE = [
-  { title: "Licensed & insured", desc: "Fully licensed Spanish tour operator carrying operator liability insurance. Risk assessments provided. Participant travel insurance is mandatory and arranged by the school." },
+  { title: "Risk assessments", desc: "Risk assessments provided for your school. Participant travel insurance is mandatory and arranged by the school." },
   { title: "Bilingual staff 24/7", desc: "Professional bilingual guides physically with your group at all times. Airport to airport." },
   { title: "Vetted accommodation", desc: "We only use hotels and residences we've personally inspected. Group-friendly, safe locations." },
   { title: "Private transport", desc: "Dedicated private coach for your group. No public transport with 30+ students." },

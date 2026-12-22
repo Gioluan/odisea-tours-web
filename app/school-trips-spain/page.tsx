@@ -101,7 +101,7 @@ const SCHOOL_TRIP_FAQ = [
   },
   {
     q: "How much does a school trip to Spain cost per student?",
-    a: "Ground-service pricing for a school group trip to Spain starts from around $1,400 per student for a seven-day program, based on a group of 20 sharing, with international flights not included. That covers accommodation, all ground transport in Spain, the guided and academic program and bilingual supervision. Travel insurance is not included: it is mandatory for every participant and arranged by the school or the families. The figure moves with the number of nights, the group size, the season, the hotel category and how much classroom time the school wants, and it is locked once dates, numbers and length are confirmed. Teacher places are free at standard ratios.",
+    a: "Ground-service pricing for a school group trip to Spain starts from around $1,400 per student for a seven-day program, based on a group of 30 sharing, with international flights not included. That covers accommodation, all ground transport in Spain, the guided and academic program and bilingual supervision. Travel insurance is not included: it is mandatory for every participant and arranged by the school or the families. The figure moves with the number of nights, the group size, the season, the hotel category and how much classroom time the school wants, and it is locked once dates, numbers and length are confirmed. Teacher places are free at standard ratios.",
   },
   {
     q: "Is Odisea Tours a safe ground operator for high school group travel in Spain?",
@@ -317,7 +317,7 @@ export default function SchoolTripsSpainPillarPage() {
           </div>
           <div className="md:col-span-7 space-y-5 text-ink/80 text-lg leading-relaxed">
             <p>
-              A school group trip to Spain starts from $1,400 per student for a seven-day program, based on a group of 20 sharing, ground services only, with international flights not included. That covers accommodation, all ground transport in Spain, the guided and academic program and bilingual supervision. Travel insurance is not included: it is mandatory for every participant and arranged by the school or the families. Teacher places are free at standard ratios.
+              A school group trip to Spain starts from $1,400 per student for a seven-day program, based on a group of 30 sharing, ground services only, with international flights not included. That covers accommodation, all ground transport in Spain, the guided and academic program and bilingual supervision. Travel insurance is not included: it is mandatory for every participant and arranged by the school or the families. Teacher places are free at standard ratios.
             </p>
             <p>
               The figure moves with the number of nights, the group size, the season, the hotel category and how much classroom time the school wants, and it is locked once dates, numbers and length are confirmed. We quote one per-student figure with the inclusions written out, so the letter that goes home to parents does not need a footnote.

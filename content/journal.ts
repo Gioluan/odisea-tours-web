@@ -1798,7 +1798,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "How much does a school trip to Spain cost per student?",
-        a: "With Odisea Tours, ground services start from around $1,400 per student for a seven-day program, based on a group of 20 sharing. That covers accommodation, ground transport in Spain, the guided program and bilingual supervision. International flights and travel insurance are not included. The price changes with the number of nights, the season, the hotel category and the group size.",
+        a: "With Odisea Tours, ground services start from around $1,400 per student for a seven-day program, based on a group of 30 sharing. That covers accommodation, ground transport in Spain, the guided program and bilingual supervision. International flights and travel insurance are not included. The price changes with the number of nights, the season, the hotel category and the group size.",
       },
       {
         q: "How far ahead should a school plan a trip to Spain?",
@@ -1827,7 +1827,7 @@ export const POSTS: Post[] = [
       "Keep medication in its original packaging with a copy of the prescription, in hand luggage. Agree who holds it and who gives it. Send allergies and diets to the operator in writing before the trip, and ask for them to be confirmed with each hotel and restaurant.",
       "Travel insurance is a must for every participant. Read what it covers: medical care abroad, bringing a student home, and a parent flying out. In Spain the number for any emergency is 112, and it is free from any phone.",
       "## Know what the price includes",
-      "Our ground services for a school group start from around $1,400 per student for a seven-day program, based on 20 people sharing. That covers accommodation, transport inside Spain, the guided program and bilingual supervision. International flights and travel insurance are not included. The price changes with the season, the hotel category, the number of nights and the size of the group.",
+      "Our ground services for a school group start from around $1,400 per student for a seven-day program, based on 30 people sharing. That covers accommodation, transport inside Spain, the guided program and bilingual supervision. International flights and travel insurance are not included. The price changes with the season, the hotel category, the number of nights and the size of the group.",
       "Whoever you travel with, ask for one page that lists what is not included. Usually that means flights, insurance, some meals, spending money and passports. Families can plan for a cost they know about. They get upset about the one they find out in May.",
       "## What a week can look like",
       "This is an example for a first trip, with two cities instead of five. Fewer hotels means fewer suitcases, fewer room lists and more time in Spain. Hotels are confirmed when the group books.",
@@ -1931,7 +1931,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "How much does a school trip to Spain cost per student?",
-        a: "Ground-service pricing starts from around $1,400 per student for a seven-day program, based on a group of 20 sharing, with international flights quoted separately. That covers accommodation, ground transport in Spain, the guided and academic program and bilingual supervision. Travel insurance is not included: it is mandatory and arranged by the school or the families. Teacher places are free at standard ratios.",
+        a: "Ground-service pricing starts from around $1,400 per student for a seven-day program, based on a group of 30 sharing, with international flights quoted separately. That covers accommodation, ground transport in Spain, the guided and academic program and bilingual supervision. Travel insurance is not included: it is mandatory and arranged by the school or the families. Teacher places are free at standard ratios.",
       },
       {
         q: "How far ahead should a school book a trip to Spain?",
@@ -1956,7 +1956,7 @@ export const POSTS: Post[] = [
       "A partner-school exchange is the highest-value format and the one that most often falls apart, because it depends on a Spanish school having the capacity and the will to host at the exact moment your calendar allows. Schools that try to arrange this directly usually find one enthusiastic contact who then changes jobs.",
       "Our role on an exchange is to carry the Spanish half: the partner school, the meeting program, the transport, the supervision and the cultural days built around the academic contact time, so the visiting staff manage their own students and nothing else. It is less glamorous than the immersion week and it produces the strongest results, because the relationships outlast the trip.",
       "## What it costs and how the money is usually found",
-      "Ground-service pricing for a school group starts from around $1,400 per student for a seven-day program, based on a group of 20 sharing, with international flights quoted separately. That figure covers accommodation, all ground transport inside Spain, the guided and academic program and bilingual supervision. Travel insurance is not included: it is mandatory and arranged by the school or the families. Teacher places are free at standard ratios. It moves with the number of nights, the group size, the season, the hotel category and how much classroom time the school wants.",
+      "Ground-service pricing for a school group starts from around $1,400 per student for a seven-day program, based on a group of 30 sharing, with international flights quoted separately. That figure covers accommodation, all ground transport inside Spain, the guided and academic program and bilingual supervision. Travel insurance is not included: it is mandatory and arranged by the school or the families. Teacher places are free at standard ratios. It moves with the number of nights, the group size, the season, the hotel category and how much classroom time the school wants.",
       "Two practical notes. First, quote per student and write the inclusions out, because the letter that goes home to parents should not need a footnote. Second, autumn and winter departures cost noticeably less than June and July for the same program, and for a language trip they are arguably better, since the cities are not full and Spanish schools are in session and therefore available for contact.",
       "## How to start",
       "Six to nine months ahead for a spring or summer trip. Schools need the runway for the approval process and families need to pay across installments. Tell us the year group, the travel window, the numbers and what your department needs the trip to deliver, and we will build the program against it and send it back with the per-student cost and the inclusions written out.",

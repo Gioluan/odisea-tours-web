@@ -123,7 +123,7 @@ const organizationSchema = {
     {
       "@type": "ContactPoint",
       contactType: "customer service",
-      email: "bookings@odisea-tours.com",
+      email: "juan@odisea-tours.com",
       telephone: "+34-670-059-797",
       areaServed: ["US", "AU", "GB", "EU", "CA"],
       availableLanguage: ["English", "Spanish"],

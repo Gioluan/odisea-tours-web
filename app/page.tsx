@@ -24,7 +24,7 @@ const HOME_FAQ = [
   },
   {
     q: "How do I plan and book a tour with Odisea?",
-    a: "Start with a free 15 to 30 minute planning call. The call confirms dates, group size, level, training partners and budget. A custom written quote follows within 48 hours with a per-traveler price. Once you accept, a $500 per-traveler deposit locks in the price and dates. Balance is due 60 days before departure. Contact bookings@odisea-tours.com, call +34 670 059 797 or book the call directly at calendly.com/juan-odisea-tours/30min.",
+    a: "Start with a free 15 to 30 minute planning call. The call confirms dates, group size, level, training partners and budget. A custom written quote follows within 48 hours with a per-traveler price. Once you accept, a $500 per-traveler deposit locks in the price and dates. Balance is due 60 days before departure. Contact juan@odisea-tours.com, call +34 670 059 797 or book the call directly at calendly.com/juan-odisea-tours/30min.",
   },
 ];
 
@@ -685,8 +685,8 @@ export default function Home() {
                 <path d="M1 5 H13 M9 1 L13 5 L9 9" stroke="currentColor" strokeWidth="1.3" />
               </svg>
             </Link>
-            <a href="mailto:bookings@odisea-tours.com" className="btn-editorial on-dark">
-              bookings@odisea-tours.com
+            <a href="mailto:juan@odisea-tours.com" className="btn-editorial on-dark">
+              juan@odisea-tours.com
             </a>
           </div>
         </div>

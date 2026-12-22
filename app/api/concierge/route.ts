@@ -235,7 +235,7 @@ export async function POST(req: Request) {
             tool_use_id: tu.id,
             content: result.ok
               ? "Inquiry delivered to the Odisea team. Confirm to the visitor and share the Calendly link."
-              : `Could not send: ${result.error}. Apologize briefly and give the visitor the Calendly link and bookings@odisea-tours.com instead.`,
+              : `Could not send: ${result.error}. Apologize briefly and give the visitor the Calendly link and juan@odisea-tours.com instead.`,
             is_error: !result.ok,
           });
         } else {
@@ -260,7 +260,7 @@ export async function POST(req: Request) {
   } catch (err) {
     console.error("[concierge]", err);
     return NextResponse.json(
-      { error: "Something went wrong. Please email bookings@odisea-tours.com or book a call at https://calendly.com/juan-odisea-tours/30min" },
+      { error: "Something went wrong. Please email juan@odisea-tours.com or book a call at https://calendly.com/juan-odisea-tours/30min" },
       { status: 500 }
     );
   }

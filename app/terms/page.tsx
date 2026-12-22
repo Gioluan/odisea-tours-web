@@ -267,8 +267,8 @@ export default function TermsPage() {
             </p>
             <p>
               If a problem is not resolved to your satisfaction during the trip, please write to{" "}
-              <a href="mailto:bookings@odisea-tours.com" className="text-gold-deep underline underline-offset-2 hover:text-gold">
-                bookings@odisea-tours.com
+              <a href="mailto:juan@odisea-tours.com" className="text-gold-deep underline underline-offset-2 hover:text-gold">
+                juan@odisea-tours.com
               </a>{" "}
               within 30 days of your return, with a description of the issue and any supporting evidence. We aim to acknowledge complaints within 5 working days and respond substantively within 28 days.
             </p>
@@ -292,8 +292,8 @@ export default function TermsPage() {
             </p>
             <p>
               You have the rights to access, rectify, erase, restrict, port and object to the processing of your personal data under the EU General Data Protection Regulation (Regulation 2016/679) and the Spanish Organic Law 3/2018. To exercise any of these rights, write to{" "}
-              <a href="mailto:bookings@odisea-tours.com" className="text-gold-deep underline underline-offset-2 hover:text-gold">
-                bookings@odisea-tours.com
+              <a href="mailto:juan@odisea-tours.com" className="text-gold-deep underline underline-offset-2 hover:text-gold">
+                juan@odisea-tours.com
               </a>
               . You also have the right to lodge a complaint with the Spanish Data Protection Agency (AEPD) at{" "}
               <a
@@ -321,8 +321,8 @@ export default function TermsPage() {
             </div>
             <p className="text-ink/85 leading-relaxed">
               Write to{" "}
-              <a href="mailto:bookings@odisea-tours.com" className="text-gold-deep underline underline-offset-2 hover:text-gold">
-                bookings@odisea-tours.com
+              <a href="mailto:juan@odisea-tours.com" className="text-gold-deep underline underline-offset-2 hover:text-gold">
+                juan@odisea-tours.com
               </a>{" "}
               or call <strong>+34 670 059 797</strong>. The shortest answer is usually a 15 minute call.
             </p>

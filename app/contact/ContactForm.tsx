@@ -34,7 +34,6 @@ export default function ContactForm() {
         throw new Error(j.error || "Something went wrong.");
       }
       setStatus("sent");
-      e.currentTarget.reset();
     } catch (err) {
       setStatus("error");
       setError(err instanceof Error ? err.message : "Unknown error");

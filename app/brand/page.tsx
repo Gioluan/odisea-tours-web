@@ -190,7 +190,7 @@ export default function BrandPage() {
               <span className="w-1.5 h-1.5 bg-gold rounded-full" />
               Download Logos
             </a>
-            <a href="mailto:bookings@odisea-tours.com?subject=Press%20%26%20Brand%20Inquiry" className="btn-editorial on-dark">
+            <a href="mailto:juan@odisea-tours.com?subject=Press%20%26%20Brand%20Inquiry" className="btn-editorial on-dark">
               Press Contact
             </a>
           </div>
@@ -445,8 +445,8 @@ export default function BrandPage() {
               <p className="font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-paper/60 mb-2">
                 Press
               </p>
-              <a href="mailto:bookings@odisea-tours.com" className="font-display text-xl link-rule">
-                bookings@odisea-tours.com
+              <a href="mailto:juan@odisea-tours.com" className="font-display text-xl link-rule">
+                juan@odisea-tours.com
               </a>
             </div>
             <div>

@@ -37,7 +37,7 @@ const localBusinessSchema = {
   name: "Odisea Tours",
   legalName: "Ground Agents Solutions S.L.",
   url: "https://odisea-tours.com",
-  email: "bookings@odisea-tours.com",
+  email: "juan@odisea-tours.com",
   telephone: "+34-670-059-797",
   priceRange: "€€-€€€",
   image: "https://odisea-tours.com/photos/odisea-tours-group-barcelona-cathedral.jpg",
@@ -58,7 +58,7 @@ const localBusinessSchema = {
     {
       "@type": "ContactPoint",
       contactType: "customer service",
-      email: "bookings@odisea-tours.com",
+      email: "juan@odisea-tours.com",
       telephone: "+34-670-059-797",
       areaServed: ["US", "AU", "GB", "EU"],
       availableLanguage: ["English", "Spanish"],
@@ -147,10 +147,10 @@ export default function ContactPage() {
                   </dt>
                   <dd>
                     <a
-                      href="mailto:bookings@odisea-tours.com"
+                      href="mailto:juan@odisea-tours.com"
                       className="link-rule font-display text-sm"
                     >
-                      bookings@odisea-tours.com
+                      juan@odisea-tours.com
                     </a>
                   </dd>
                 </div>

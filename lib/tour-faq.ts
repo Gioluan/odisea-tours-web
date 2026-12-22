@@ -42,7 +42,7 @@ export function buildTourFaq(tour: Tour): FaqItem[] {
     },
     {
       q: `How do I book the ${fullTitle} tour and what is the typical price range?`,
-      a: `Booking starts with a free 15 to 30 minute planning call where we confirm dates, group size and inclusions. A custom quote follows within 48 hours with a per-traveler price. Pricing varies by season, group size and lodging tier. Final terms include a refundable deposit and tiered cancellation policy. Contact bookings@odisea-tours.com or use the plan-your-tour form.`,
+      a: `Booking starts with a free 15 to 30 minute planning call where we confirm dates, group size and inclusions. A custom quote follows within 48 hours with a per-traveler price. Pricing varies by season, group size and lodging tier. Final terms include a refundable deposit and tiered cancellation policy. Contact juan@odisea-tours.com or use the plan-your-tour form.`,
     },
   ];
 

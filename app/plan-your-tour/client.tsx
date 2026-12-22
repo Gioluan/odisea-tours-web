@@ -32,6 +32,7 @@ const DESTINATIONS = [
 export default function PlanYourTourPage() {
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
+  const [failed, setFailed] = useState(false);
   const [form, setForm] = useState({
     name: "",
     email: "",
@@ -44,6 +45,7 @@ export default function PlanYourTourPage() {
     destination: "",
     preferredDates: "",
     message: "",
+    website: "",
   });
 
   const update = (field: string, value: string) =>
@@ -60,30 +62,42 @@ export default function PlanYourTourPage() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setSending(true);
+    setFailed(false);
 
     const sportLabel = SPORTS.find((s) => s.value === form.sport)?.label || "Not specified";
-    const subject = `${form.sport === "softball" ? "Softball" : "Tour"} Inquiry / ${form.clubName || form.name} (${form.groupType || sportLabel})`;
-    const body = [
-      `Name: ${form.name}`,
-      `Email: ${form.email}`,
-      `Phone: ${form.phone || "Not provided"}`,
-      `Club/Team: ${form.clubName}`,
-      `Sport: ${sportLabel}`,
-      `Group Type: ${form.groupType}`,
-      `Group Size: ${form.groupSize}`,
-      `Families traveling: ${form.families || "Not specified"}`,
-      `Destination: ${form.destination}`,
-      `Preferred Dates: ${form.preferredDates || "Flexible"}`,
-      `Message: ${form.message || "No additional message"}`,
+    const groupLabel = GROUP_TYPES.find((g) => g.value === form.groupType)?.label;
+    const message = [
+      form.message || "No additional message",
       "",
-      "Sent from odisea-tours.com",
+      `Families traveling: ${form.families || "Not specified"}`,
+      `Destination: ${form.destination || "Not specified"}`,
+      "Sent from the Plan Your Tour form",
     ].join("\n");
 
-    const mailtoUrl = `mailto:juan@odisea-tours.com?cc=bookings@odisea-tours.com&subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    window.open(mailtoUrl, "_blank");
-
-    setSending(false);
-    setSent(true);
+    try {
+      const res = await fetch("/api/inquiry", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: form.name,
+          email: form.email,
+          phone: form.phone,
+          org: form.clubName,
+          tourType: groupLabel ? `${sportLabel}, ${groupLabel}` : sportLabel,
+          groupSize: form.groupSize || "Not specified",
+          travelMonth: form.preferredDates || "Flexible",
+          message,
+          website: form.website,
+        }),
+      });
+      if (!res.ok) throw new Error("send failed");
+      setSent(true);
+      window.scrollTo(0, 0);
+    } catch {
+      setFailed(true);
+    } finally {
+      setSending(false);
+    }
   };
 
   /* ─── Success state ─── */
@@ -101,8 +115,7 @@ export default function PlanYourTourPage() {
               You&apos;re one step closer to Spain
             </h1>
             <p className="text-paper/50 text-lg mb-4 max-w-md mx-auto">
-              Your email client should have opened with your inquiry.
-              Send it and Juan will get back to you within 24 hours.
+              We have received your inquiry. Juan will get back to you within 24 hours.
             </p>
             <p className="font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-paper/30 mb-10">
               Prefer to chat right now? WhatsApp is faster.
@@ -397,6 +410,18 @@ export default function PlanYourTourPage() {
               />
             </div>
 
+            {/* Honeypot */}
+            <input
+              type="text"
+              name="website"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              value={form.website}
+              onChange={(e) => update("website", e.target.value)}
+              className="hidden"
+            />
+
             {/* Submit */}
             <div className="reveal">
               <button
@@ -407,6 +432,14 @@ export default function PlanYourTourPage() {
                 <span className="w-1.5 h-1.5 bg-gold rounded-full" />
                 {sending ? "Sending..." : "Send Inquiry to Odisea Tours"}
               </button>
+
+              {failed && (
+                <p role="alert" className="text-sm text-red-800 border border-red-800/30 p-4 mt-4">
+                  Your inquiry was not sent. Please try again, write to{" "}
+                  <a href="mailto:juan@odisea-tours.com" className="underline">juan@odisea-tours.com</a>{" "}
+                  or use WhatsApp below.
+                </p>
+              )}
 
               <p className="font-mono-editorial text-[0.6rem] tracking-[0.28em] uppercase text-ink-muted text-center mt-4">
                 No commitment. Juan will personally reply within 24 hours.

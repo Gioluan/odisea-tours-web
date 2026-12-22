@@ -82,8 +82,8 @@ export default function Footer() {
               </p>
               <ul className="space-y-2.5 text-sm text-paper/80 font-mono-editorial">
                 <li>
-                  <a href="mailto:bookings@odisea-tours.com" className="link-rule">
-                    bookings@odisea-tours.com
+                  <a href="mailto:juan@odisea-tours.com" className="link-rule">
+                    juan@odisea-tours.com
                   </a>
                 </li>
                 <li>+34 670 059 797</li>

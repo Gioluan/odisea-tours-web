@@ -432,10 +432,10 @@ export default async function TourDetail({
                 </svg>
               </Link>
               <a
-                href="mailto:bookings@odisea-tours.com"
+                href="mailto:juan@odisea-tours.com"
                 className="btn-editorial"
               >
-                bookings@odisea-tours.com
+                juan@odisea-tours.com
               </a>
               <a href="https://wa.me/34670059797" target="_blank" rel="noopener noreferrer" className="font-mono-editorial text-[0.6rem] tracking-[0.22em] uppercase text-ink/50 hover:text-ink transition-colors link-rule">WhatsApp us</a>
             </div>

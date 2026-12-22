@@ -327,10 +327,10 @@ export default function SchoolsPage() {
                 Plan a School Tour
               </Link>
               <a
-                href="mailto:bookings@odisea-tours.com"
+                href="mailto:juan@odisea-tours.com"
                 className="link-rule text-paper/50 hover:text-paper text-sm transition-colors"
               >
-                bookings@odisea-tours.com
+                juan@odisea-tours.com
               </a>
               <a href="https://wa.me/34670059797" target="_blank" rel="noopener noreferrer" className="font-mono-editorial text-[0.6rem] tracking-[0.22em] uppercase text-paper/50 hover:text-paper transition-colors link-rule">WhatsApp us</a>
             </div>

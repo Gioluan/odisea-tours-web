@@ -2,7 +2,8 @@
 
 import Script from "next/script";
 
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+// The env value can carry a trailing newline, which breaks the inline script.
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID?.trim();
 
 export default function Analytics() {
   if (!GA_ID) return null;

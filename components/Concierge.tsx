@@ -171,7 +171,7 @@ export default function Concierge() {
             role: "assistant",
             content:
               data.error ||
-              "Sorry, something went wrong. You can email bookings@odisea-tours.com or book a call below.",
+              "Sorry, something went wrong. You can email juan@odisea-tours.com or book a call below.",
           },
         ]);
       } else {
@@ -185,7 +185,7 @@ export default function Concierge() {
         {
           role: "assistant",
           content:
-            "I could not reach the team just now. Please email bookings@odisea-tours.com or book a call below.",
+            "I could not reach the team just now. Please email juan@odisea-tours.com or book a call below.",
         },
       ]);
     } finally {

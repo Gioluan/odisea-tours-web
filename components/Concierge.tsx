@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
 const CALENDLY = "https://calendly.com/juan-odisea-tours/30min";
@@ -55,6 +56,7 @@ function renderContent(text: string) {
 }
 
 export default function Concierge() {
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState<Msg[]>([GREETING]);
   const [input, setInput] = useState("");
@@ -200,6 +202,9 @@ export default function Concierge() {
       send();
     }
   }
+
+  // The ad page has its own form and WhatsApp button; the bubble would cover them on phones.
+  if (pathname === "/coaches") return null;
 
   return (
     <>

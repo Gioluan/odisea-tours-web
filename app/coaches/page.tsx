@@ -88,7 +88,7 @@ export default function CoachesPage() {
           </p>
           <Piece name="mancha" w={1100} h={540} alt="Windmills and vineyards of La Mancha, made of cut paper" className="w-full max-w-[620px]" />
         </div>
-        <Way className="left-[91%] top-[40%] lg:left-[50.5%] lg:top-[45%]" />
+        <Way className="left-[91%] top-[40%] lg:left-[50%] lg:top-[64%]" />
         <Way className="left-[60%] bottom-[30px] lg:left-[60%] lg:bottom-[60px]" />
       </Land>
 

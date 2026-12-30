@@ -50,7 +50,7 @@ export default function CoachForm({ whatsapp }: { whatsapp: string }) {
 
   if (status === "sent") {
     return (
-      <div role="status" ref={(el) => el?.scrollIntoView({ block: "center" })} className="mt-10 max-w-[620px] bg-white p-7 md:p-9 shadow-[0_6px_20px_rgba(20,32,43,.14)]">
+      <div role="status" ref={(el) => el?.scrollIntoView({ block: "center" })} className="py-10">
         <p className="text-2xl font-bold">Juan has your message</p>
         <p className="mt-2 text-lg leading-relaxed">
           He will read it and write back to you by email.
@@ -60,7 +60,7 @@ export default function CoachForm({ whatsapp }: { whatsapp: string }) {
   }
 
   return (
-    <form onSubmit={onSubmit} className="mt-10 max-w-[620px]">
+    <form onSubmit={onSubmit}>
       <div className="grid sm:grid-cols-2 gap-x-5 gap-y-5">
         <Field label="Your name" name="name" autoComplete="name" required />
         <Field label="Club or school" name="org" autoComplete="organization" required />

@@ -20,6 +20,8 @@ const WHATSAPP =
   "https://wa.me/34670059797?text=" +
   encodeURIComponent("Hi Juan, I'm a soccer coach and I'd like to take my club to Spain. Our dates: \nWhat we want to achieve: ");
 
+const CALENDLY = "https://calendly.com/juan-odisea-tours/30min";
+
 const WRAP = "max-w-[1240px] mx-auto px-5 md:px-10";
 const CITY = "font-display leading-[0.86] tracking-[-0.035em]";
 const LEAD = "mt-5 text-xl md:text-2xl leading-snug max-w-[24ch] md:max-w-[26ch]";
@@ -57,7 +59,7 @@ export default function CoachesPage() {
             </div>
           </div>
           <div id="form" className="scroll-mt-24 bg-white p-5 md:p-8 shadow-[0_24px_60px_rgba(4,20,45,.42)]">
-            <CoachForm whatsapp={WHATSAPP} />
+            <CoachForm whatsapp={WHATSAPP} calendly={CALENDLY} />
           </div>
         </div>
         <Way className="left-[86%] bottom-[190px] lg:left-[13%] lg:bottom-[540px]" />
@@ -148,6 +150,9 @@ export default function CoachesPage() {
               <a href="#form" className="h-14 px-8 grid place-items-center bg-[#D3262E] hover:bg-[#B51D25] text-white text-lg font-bold focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-[#14202B]">Tell Juan your dates</a>
               <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="h-14 px-7 grid place-items-center border border-[#14202B]/45 hover:border-[#14202B] text-lg font-bold focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-[#14202B]">Write on WhatsApp</a>
             </div>
+            <p className="mt-6 text-lg">
+              Or <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="font-bold underline underline-offset-4 decoration-2 hover:text-[#B51D25]">book a call with Juan</a>
+            </p>
           </div>
           <video
             src="/coaches/how-it-works.mp4"

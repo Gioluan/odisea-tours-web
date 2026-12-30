@@ -12,7 +12,8 @@ const GOALS = [
 const INPUT =
   "w-full mt-1.5 h-12 px-3.5 bg-white border border-[#14202B]/45 text-base text-[#14202B] focus:outline-none focus-visible:border-[#D3262E] focus-visible:ring-2 focus-visible:ring-[#D3262E]/30";
 
-export default function CoachForm({ whatsapp }: { whatsapp: string }) {
+export default function CoachForm({ whatsapp, calendly }: { whatsapp: string; calendly: string }) {
+  const [who, setWho] = useState({ name: "", email: "" });
   const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
   const [error, setError] = useState("");
 
@@ -41,6 +42,7 @@ export default function CoachForm({ whatsapp }: { whatsapp: string }) {
       (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.("event", "generate_lead", {
         event_label: "coaches_page",
       });
+      setWho({ name: d.name, email: d.email });
       setStatus("sent");
     } catch {
       setStatus("idle");
@@ -50,11 +52,20 @@ export default function CoachForm({ whatsapp }: { whatsapp: string }) {
 
   if (status === "sent") {
     return (
-      <div role="status" ref={(el) => el?.scrollIntoView({ block: "center" })} className="py-10">
+      <div role="status" ref={(el) => el?.scrollIntoView({ block: "center" })} className="py-10 lg:min-h-[720px] lg:flex lg:flex-col lg:items-start lg:justify-center">
         <p className="text-2xl font-bold">Juan has your message</p>
         <p className="mt-2 text-lg leading-relaxed">
-          He will read it and write back to you by email.
+          We received it at juan@odisea-tours.com. He will read it and write back to you by email.
         </p>
+        <p className="mt-8 text-lg font-bold">Want to talk sooner?</p>
+        <a
+          href={`${calendly}?${new URLSearchParams(who)}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-3 inline-grid place-items-center h-14 px-7 bg-[#D3262E] hover:bg-[#B51D25] text-white text-lg font-bold focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-[#14202B]"
+        >
+          Pick a time for a call
+        </a>
       </div>
     );
   }

@@ -2,6 +2,13 @@
 import { useState } from "react";
 
 const SIZES = ["Under 15", "15–30", "30–60", "60–120", "120+"];
+const GOALS = [
+  "Training with top clubs",
+  "A tournament",
+  "Games against local teams",
+  "Learning for our coaches",
+  "Time for families to enjoy Spain",
+];
 const INPUT =
   "w-full mt-1.5 h-12 px-3.5 bg-white border border-[#14202B]/45 text-base text-[#14202B] focus:outline-none focus-visible:border-[#D3262E] focus-visible:ring-2 focus-visible:ring-[#D3262E]/30";
 
@@ -13,7 +20,10 @@ export default function CoachForm({ whatsapp }: { whatsapp: string }) {
     e.preventDefault();
     setStatus("sending");
     setError("");
-    const d = Object.fromEntries(new FormData(e.currentTarget).entries()) as Record<string, string>;
+    const form = new FormData(e.currentTarget);
+    const goals = form.getAll("goals").join(", ");
+    form.delete("goals");
+    const d = Object.fromEntries(form.entries()) as Record<string, string>;
     const from = new URLSearchParams(window.location.search).get("utm_campaign");
     try {
       const res = await fetch("/api/inquiry", {
@@ -23,6 +33,7 @@ export default function CoachForm({ whatsapp }: { whatsapp: string }) {
           ...d,
           tourType: "Soccer club tour (coaches page)",
           message:
+            `What they want to achieve: ${goals || "not chosen"}\n\n` +
             (d.message?.trim() || "No extra message.") + (from ? `\n\nCame from: ${from.slice(0, 80)}` : ""),
         }),
       });
@@ -40,9 +51,9 @@ export default function CoachForm({ whatsapp }: { whatsapp: string }) {
   if (status === "sent") {
     return (
       <div role="status" ref={(el) => el?.scrollIntoView({ block: "center" })} className="mt-10 max-w-[620px] bg-white p-7 md:p-9 shadow-[0_6px_20px_rgba(20,32,43,.14)]">
-        <p className="text-2xl font-bold">We have your dates</p>
+        <p className="text-2xl font-bold">Juan has your message</p>
         <p className="mt-2 text-lg leading-relaxed">
-          Juan will read your message and write back to you by email.
+          He will read it and write back to you by email.
         </p>
       </div>
     );
@@ -63,6 +74,17 @@ export default function CoachForm({ whatsapp }: { whatsapp: string }) {
             {SIZES.map((s) => <option key={s}>{s}</option>)}
           </select>
         </label>
+        <fieldset className="sm:col-span-2">
+          <legend className="font-semibold">What do you want to achieve? Choose all that fit</legend>
+          <div className="mt-2.5 flex flex-wrap gap-2.5">
+            {GOALS.map((g) => (
+              <label key={g} className="min-h-12 px-4 py-2.5 flex items-center gap-2.5 bg-white border border-[#14202B]/45 hover:border-[#14202B] cursor-pointer has-checked:border-[#D3262E] has-checked:ring-1 has-checked:ring-[#D3262E] has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-[#14202B]">
+                <input type="checkbox" name="goals" value={g} className="size-4 accent-[#D3262E]" />
+                {g}
+              </label>
+            ))}
+          </div>
+        </fieldset>
         <label className="block font-semibold sm:col-span-2">
           Anything else? (optional)
           <textarea name="message" rows={3} placeholder="Age group, cities you like, clubs you want to train with" className={INPUT + " h-auto py-3 resize-y"} />
@@ -74,7 +96,7 @@ export default function CoachForm({ whatsapp }: { whatsapp: string }) {
 
       <div className="mt-7 flex flex-col sm:flex-row gap-3">
         <button type="submit" disabled={status === "sending"} className="h-14 px-8 bg-[#D3262E] hover:bg-[#B51D25] text-white text-lg font-bold cursor-pointer disabled:opacity-60 focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-[#14202B]">
-          {status === "sending" ? "Sending" : "Send my dates"}
+          {status === "sending" ? "Sending" : "Send to Juan"}
         </button>
         <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="h-14 px-7 grid place-items-center bg-white border border-[#14202B]/45 hover:border-[#14202B] text-lg font-bold focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-[#14202B]">
           Write on WhatsApp

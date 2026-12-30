@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import CoachForm from "./CoachForm";
 
 export const metadata: Metadata = {
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
 
 const WHATSAPP =
   "https://wa.me/34670059797?text=" +
-  encodeURIComponent("Hi Juan, I'm a soccer coach and I'd like to take my club to Spain. Our dates: ");
+  encodeURIComponent("Hi Juan, I'm a soccer coach and I'd like to take my club to Spain. Our dates: \nWhat we want to achieve: ");
 
 // The page behind the coach ad: same squared paper, red pen and three steps as the film.
 export default function CoachesPage() {
@@ -32,13 +33,27 @@ export default function CoachesPage() {
     >
       <div className="max-w-[1160px] mx-auto px-5 md:px-10 pt-28 md:pt-36 pb-16 md:pb-24 grid lg:grid-cols-[minmax(0,1fr)_400px] gap-x-16 gap-y-12 items-start">
         <div>
-          <h1 className="font-display text-[clamp(2.5rem,6.2vw,4.75rem)] leading-[0.98] max-w-[13ch] text-balance">
-            Tell us your dates and we start planning
+          <h1 className="font-display text-[clamp(2.5rem,6.2vw,4.75rem)] leading-[0.98] max-w-[16ch] text-balance">
+            Tell Juan your dates and what you want to achieve
           </h1>
-          <p className="mt-5 text-lg md:text-xl leading-relaxed max-w-[52ch]">
-            Your players train with top clubs in Madrid, Valencia and Barcelona. We send you a
-            custom itinerary for your club, and you change what you want.
-          </p>
+          <div className="mt-8 flex items-center gap-5 md:gap-7 max-w-[620px]">
+            <Image
+              src="/photos/juan-sanchez-odisea-tours-director.jpg"
+              alt="Juan Sanchez, director of Odisea Tours"
+              width={400}
+              height={400}
+              sizes="160px"
+              priority
+              className="w-28 md:w-40 h-auto shrink-0 border-[6px] border-b-[18px] border-white shadow-[0_8px_22px_rgba(20,32,43,.24)] -rotate-2"
+            />
+            <div>
+              <p className="text-lg md:text-xl leading-relaxed">
+                Some clubs come for top training, others for a tournament. Tell me what you want and
+                we start planning your trip.
+              </p>
+              <p className="mt-2 font-bold">Juan Sanchez, director of Odisea Tours</p>
+            </div>
+          </div>
           <CoachForm whatsapp={WHATSAPP} />
         </div>
 

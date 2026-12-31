@@ -102,3 +102,14 @@ export async function patchDoc(path: string, fields: Record<string, unknown>, op
   }
   return res.json();
 }
+
+/** Adds 1 to `count` on each document, creating it if needed. */
+export async function addOne(paths: string[]) {
+  const root = base().replace("https://firestore.googleapis.com/v1/", "");
+  const res = await fetch(`${base()}:commit`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${await accessToken()}`, "Content-Type": "application/json" },
+    body: JSON.stringify({ writes: paths.map(p => ({ transform: { document: `${root}/${p}`, fieldTransforms: [{ fieldPath: "count", increment: { integerValue: "1" } }] } })) }),
+  });
+  if (!res.ok) throw new Error(`count ${res.status}`);
+}

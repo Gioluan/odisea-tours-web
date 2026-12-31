@@ -204,7 +204,7 @@ export default function Concierge() {
   }
 
   // The ad page has its own form and WhatsApp button; the bubble would cover them on phones.
-  if (pathname === "/coaches") return null;
+  if (pathname === "/coaches" || pathname === "/session") return null;
 
   return (
     <>

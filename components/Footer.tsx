@@ -8,7 +8,8 @@ export default function Footer() {
   if (
     pathname?.startsWith("/for/") ||
     pathname?.startsWith("/partners/") ||
-    pathname === "/kearny-fc"
+    pathname === "/kearny-fc" ||
+    pathname === "/session"
   ) return null;
   return (
     <footer className="bg-ink text-paper pt-24 pb-10 relative overflow-hidden">

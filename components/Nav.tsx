@@ -21,7 +21,8 @@ export default function Nav() {
   if (
     pathname?.startsWith("/for/") ||
     pathname?.startsWith("/partners/") ||
-    pathname === "/kearny-fc"
+    pathname === "/kearny-fc" ||
+    pathname === "/session"
   ) return null;
 
   // Only the home page has a dark hero at the top.
